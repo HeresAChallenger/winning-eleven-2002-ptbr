@@ -3,14 +3,14 @@ import struct,numpy as np
 from imgs import tabela,B
 from lz import dec
 class Arq:
-    def __init__(s,n):
-        s.n=n;s.d=bytearray(open('/root/work/fs/'+n,'rb').read());s.T=tabela(s.d);s.q={}
+    def __init__(s,n,base=B):
+        s.n=n;s.base=base;s.d=bytearray(open('/root/work/fs/'+n,'rb').read());s.T=tabela(s.d,base);s.q={};s.so=None
     def _b(s,x,y):
         for i,t in enumerate(s.T):
             a,k,tx,ty,w,h,p=t
-            if k==10 and tx<=x<tx+w and ty<=y<ty+h:
+            if (s.so is None or a in s.so) and k==10 and tx<=x<tx+w and ty<=y<ty+h:
                 if i not in s.q:
-                    m=np.frombuffer(dec(s.d,p)[0],np.uint8).reshape(h,w*2);z=np.zeros((h,w*4),np.uint8);z[:,0::2]=m&15;z[:,1::2]=m>>4;s.q[i]=[z,z.copy()]
+                    m=np.frombuffer(dec(s.d,p)[0],np.uint8).reshape(-1,w*2);z=np.zeros((len(m),w*4),np.uint8);z[:,0::2]=m&15;z[:,1::2]=m>>4;s.q[i]=[z,z.copy()]
                 return s.q[i][0],(x-tx)*4,y-ty,w*4,h
         raise KeyError((s.n,x,y))
     def le(s,pag,u,v,w,h):
@@ -42,5 +42,5 @@ class Arq:
             else:
                 while len(s.d)%4:s.d.append(0)
                 q=len(s.d);s.d+=n;log(s.n,'NO FIM DO ARQUIVO',len(n))
-            struct.pack_into('<I',s.d,a+12,q+B)
+            struct.pack_into('<I',s.d,a+12,q+s.base)
         return s.d

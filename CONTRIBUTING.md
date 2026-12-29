@@ -14,7 +14,7 @@ Os textos em português ficam em `ferramentas/`:
 - `pt/partida.py`: formação, intervalo, resultado e replay.
 - `pt/edi.py`: modo de edição.
 - `pt/paises.py` e `pt/clubes.py`: seleções e clubes.
-- `nomes/nomes_final.json`: jogadores. A ordem é a do jogo, então troque só o texto e nunca mude a posição.
+- `nomes/nomes_final.json`: jogadores. A ordem é a do jogo, então troque só o texto e nunca mude a posição. Não apague nem reordene nada em `nomes/ordem_longos.json`: os saves dependem dele.
 
 O número antes de cada texto é a posição dele no programa do jogo. O espaço é limitado, e a montagem avisa com `SEM LUGAR` quando um texto não cabe.
 

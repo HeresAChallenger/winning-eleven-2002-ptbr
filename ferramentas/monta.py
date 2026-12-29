@@ -302,13 +302,16 @@ def fonte16(d,g):
     assert len(code)<=0x30 and 0x30+len(tb)<=0x8008fdb0-f,(len(code),len(tb))
     d[at(f):at(0x8008fdb0)]=bytes(0x8008fdb0-f);d[at(f):at(f)+len(code)]=code;d[at(T):at(T)+len(tb)]=tb
 def lo(v):v&=0xffff;return v-0x10000 if v&0x8000 else v
+CRESCE=set()
 def grava(saida,novos):
     shutil.copyfile(R+'en/en.bin',saida)
     f=open(saida,'r+b');L={n:(l,s) for n,l,s in iso.lista(f)};ini=sorted(l for l,_ in L.values())
     for n,d in novos.items():
         l,s=L[n];q=-(-len(d)//2048);lim=min(x for x in ini if x>l)-l
-        assert q<=-(-s//2048),(n,'cresceu',len(d),s)
+        assert q<=(lim if n in CRESCE else -(-s//2048)),(n,'cresceu',len(d),s)
+        q0=-(-s//2048)
         for i in range(q):
+            if q>q0 and i>=q0-1:f.seek((l+i)*2352+16);f.write((b'\0\0\x89\0' if i==q-1 else b'\0\0\x08\0')*2)   # setor livre é form 2: vira form 1 de dados
             f.seek((l+i)*2352+24);f.write(bytes(d[i*2048:i*2048+2048]).ljust(2048,b'\0'))
     f.close();open(saida[:-3]+'cue','w').write(open(R+'en/en.cue').read().replace('en.bin',os.path.basename(saida)))
 if __name__=='__main__':

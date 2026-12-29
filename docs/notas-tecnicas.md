@@ -28,6 +28,7 @@ O `pt.bin` da montagem não tem os códigos de correção dos setores alterados.
 - **Escrita geral:** rotina `0x80031ba4`, com uma estrutura de 20 bytes (x, y, paleta, largura, texto, fonte, alinhamento). Um texto mais largo que a caixa simplesmente não é desenhado.
 - **Letreiros dos menus:** a folha de letras vem de DATSEL.BIN e DATSEL3.BIN. O katakana deu lugar a letras latinas com acentos, em Latin-1.
 - **Ajudas:** o jogo usa letras de 2 bytes. Aqui, cada par de bytes desenha duas letras de 6 pontos.
+- **Nomes dos jogadores:** 10 bytes por nome. Um nome longo de fábrica vira um código que aponta para o texto, e `nomes/ordem_longos.json` mantém a posição dele entre versões. Um nome digitado com 11 ou 12 letras é guardado em 5 bits por letra (`nome12.py`).
 - **Folhas de imagem:** os arquivos `BIN/*.BIN` têm entradas de 16 bytes e dados comprimidos. O leitor está em `tools/lz.py`.
 - **Tabelas da liga:** o jogo desenha no máximo 128 pedaços de texto por tela. Alguns grupos de letras viraram um desenho só para caber.
 

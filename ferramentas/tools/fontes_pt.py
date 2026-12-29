@@ -31,11 +31,22 @@ def sup7(b,c):
         b=np.vstack([b[1:],np.zeros((1,b.shape[1]),np.uint8)]);b[10,4:7]=(5,0xa,5);b[11,3:7]=(5,0xa,0xf,0);return b
     r=[i for i in range(12) if i not in(4,8)];b=np.vstack([np.zeros((2,b.shape[1]),np.uint8),b[r]])[:12]
     a=AC[k];h,w=a.shape;x=max(0,min((b.shape[1]-w)//2+1,b.shape[1]-w));w=min(w,b.shape[1]);b[0:3,x:x+w]=np.maximum(b[0:3,x:x+w],a[:,:w]);return b
-NOVAS='åæèëïñöøüä';MAI=dict(zip('ÉÓÁÖÜ',(0xec,0xee,0xf2,0xf9,0xfb)))
-BN=dict(zip(NOVAS,'aaeeinoouaao'))
+NOVAS='åæèëïñöøüäð';MAI=dict(zip('ÉÓÁÖÜ',(0xec,0xee,0xf2,0xf9,0xfb)))
+BN=dict(zip(NOVAS,'aaeeinoouab'))
+def eszett(b):
+    """ß no lugar do ð, com a altura da letra b"""
+    if b.shape[0]==12 and b.dtype!=bool:return np.vstack([np.zeros((3,8),np.uint8),np.array([[int(v,16) for v in l] for l in '05555500 55dffc50 59f55f95 59f5dc50 59f5fc50 59f55f95 59f55f95 59f9fd50 55555550'.split()],np.uint8)])
+    k=np.flatnonzero((b>=(6 if b.dtype!=bool else 1)).any(1));a,n=int(k[0]),int(k[-1]-k[0]+1)
+    m=['.##..','#..#.','#..#.','#.#..','#..#.','#...#','#...#','#.##.'];r=[m[round(i*7/(n-1))] for i in range(n)]
+    z=np.zeros((b.shape[0],5 if b.dtype==bool else 6),b.dtype)
+    for i,l in enumerate(r):
+        for j,q in enumerate(l):
+            if q=='#':z[a+i,j]=1 if b.dtype==bool else 7
+    return np.pad(z,((0,0),(1,1))) if b.dtype==bool else z   # as letras do placar trazem a margem do contorno
 def nova(b,c,topo=3):
     """acento novo sobre a letra minúscula b (12 linhas na 7 e na edição, 16 na 1)"""
     b=b.copy();h,w=b.shape
+    if c=='ð':return eszett(b)
     if c=='ø':
         k=np.flatnonzero((b>=(6 if h==16 else 1)).any(1));a,z=k[0],k[-1]
         for y in range(a,z+1):
@@ -239,6 +250,8 @@ def contorno(m):
         for x in(-1,0,1):d|=np.roll(np.roll(p,y,0),x,1)
     d=d[1:-1,1:-1];return np.where(m,8,np.where(d,15,0)).astype(np.uint8)
 RISCO={'´':[(1,2),(2,1)],'`':[(1,1),(2,2)],'^':[(1,1),(1,2),(2,0),(2,3)],'~':[(1,1),(1,3),(2,0),(2,2)],'¨':[(2,0),(2,3)],'°':[(0,1),(0,2),(1,0),(1,3),(2,1),(2,2)]}
+# mesmos sinais para letra de largura ímpar, para o centro cair no mesmo ponto
+IMPAR={'^':[(1,1),(2,0),(2,2)],'~':[(1,1),(1,2),(1,4),(2,0),(2,3)],'¨':[(2,0),(2,2)],'°':[(0,1),(1,0),(1,2),(2,1)]}
 QUAL=dict(zip('áâãàéêíóôõúåèëïñöüäÉÓÁÖÜ','´^~`´^´´^~´°`¨¨~¨¨¨´´´¨¨'))
 import unicodedata
 def fonteplaca(asm,sel,at,arq,vagos):
@@ -256,8 +269,9 @@ def fonteplaca(asm,sel,at,arq,vagos):
         if c=='æ':
             m=corta(G['a'])==8;e=corta(G['e'])==8;m=np.hstack([m[:,:-1],e[:,2:]])
         else:
-            b=unicodedata.normalize('NFD',c)[0] if c!='ø' else 'o';m=corta(G[b])==8
-            if c=='ç':m[11,m.shape[1]//2]=1
+            b={'ø':'o','ð':'b'}.get(c) or unicodedata.normalize('NFD',c)[0];m=corta(G[b])==8
+            if c=='ð':m=eszett(m)
+            elif c=='ç':m[11,m.shape[1]//2]=1
             elif c=='ø':
                 r=np.flatnonzero(m.any(1));w=m.shape[1]
                 for y in range(r[0],r[-1]+1):m[y,1+round((w-3)*(r[-1]-y)/(r[-1]-r[0]))]=1
@@ -268,7 +282,7 @@ def fonteplaca(asm,sel,at,arq,vagos):
                     m=np.vstack([m[1:],np.zeros((1,m.shape[1]),bool)]) if 0 else m
                 if c in'íï':
                     m[:3]=0;m=np.pad(m,((0,0),(1,1)))
-                R=RISCO[QUAL[c]];lw=max(q for _,q in R)+1;o=(m.shape[1]-lw)//2
+                k=QUAL[c];R=IMPAR.get(k,RISCO[k]) if m.shape[1]%2 else RISCO[k];lw=max(q for _,q in R)+1;o=(m.shape[1]-lw+(k=='´'))//2
                 for y,q in R:m[max(y-(1 if b.isupper() else 0),0),o+q]=1
         b=contorno(m);w=b.shape[1];assert x+w<=256
         for F_ in F:F_.poe(P,x,48,b)
@@ -279,17 +293,10 @@ def fonteplaca(asm,sel,at,arq,vagos):
     D=0x80088794;FIM=0x80088ad4
     import json;json.dump({**{c:K[c-0x21]&15 for c in range(0x21,0x7b)},**{0xe0+k:T[2*k+1] for k in range(32)}},open('/root/work/larg_placa.json','w'))
     f=lambda mede:asm(f"""
-     lbu $t0,0($a0)
-     addiu $t9,$zero,1
-     bne $t0,$t9,nao
-     move $t0,$a0
-     lbu $t1,1($a0)
-     lbu $t2,2($a0)
-     sll $t1,$t1,6
-     addu $t1,$t1,$t2
-     lui $t2,0x801f
-     addu $t1,$t1,$t2
-     addiu $a0,$t1,{0x3000-0x40*64-0x40}
+     move $t8,$ra
+     jal 0x801f6000
+     nop
+     move $ra,$t8
      move $t0,$a0
      nao:
      lbu $t1,0($t0)
@@ -455,17 +462,10 @@ def fonteplaca(asm,sel,at,arq,vagos):
      jr $ra
      addiu $sp,$sp,0x48
     larg:
-     lbu $t0,0($a0)
-     addiu $t9,$zero,1
-     bne $t0,$t9,simples
-     move $t0,$a0
-     lbu $t1,1($a0)
-     lbu $t2,2($a0)
-     sll $t1,$t1,6
-     addu $t1,$t1,$t2
-     lui $t2,0x801f
-     addu $t1,$t1,$t2
-     addiu $a0,$t1,{0x3000-0x40*64-0x40}
+     move $t8,$ra
+     jal 0x801f6000
+     nop
+     move $ra,$t8
      move $t0,$a0
      simples:
      lbu $t1,0($t0)
@@ -570,7 +570,7 @@ def corpo_larg(c):
 def editor(asm,s8,at):
     """Editar nomes: a lista usa a rotina nova e o campo de edição recebe o nome por extenso, sem acento e com até 10 letras"""
     ini,fim=0x800cec34,0x800cf0dc
-    dob=''.join({'æ':'a','ø':'o'}.get(chr(c),unicodedata.normalize('NFD',chr(c))[0]) for c in range(0xe0,0x100))
+    dob=''.join({'æ':'a','ø':'o','ð':'s'}.get(chr(c),unicodedata.normalize('NFD',chr(c))[0]) for c in range(0xe0,0x100))
     dob=bytearray(ord(x) if ord(x)<128 else 0x2d for x in dob)
     for c,k in MAI.items():dob[k-0xe0]=ord(unicodedata.normalize('NFD',c)[0])
     q=lambda F:asm(f"""
@@ -609,21 +609,13 @@ def editor(asm,s8,at):
      addiu $t3,$t3,-1
      bnez $t3,guarda
      addiu $t2,$t2,1
-     move $t1,$t5
-     lbu $t2,0($t5)
-     addiu $t3,$zero,1
-     bne $t2,$t3,texto
-     nop
-     lbu $t2,1($t5)
-     lbu $t3,2($t5)
-     sll $t2,$t2,6
-     addu $t2,$t2,$t3
-     lui $t3,0x801f
-     addu $t2,$t2,$t3
-     addiu $t1,$t2,{0x3000-0x40*64-0x40}
-     texto:
+     move $t8,$ra
+     jal 0x801f6000
+     move $a0,$t5
+     move $ra,$t8
+     move $t1,$a0
      move $t7,$t0
-     addiu $t8,$zero,10
+     addiu $t8,$zero,12
      letra:
      lbu $t2,0($t1)
      addiu $t1,$t1,1
@@ -682,10 +674,75 @@ def editor(asm,s8,at):
      bnez $t6,compara
      addiu $t5,$t5,12
      copia:
+     move $t1,$a1
+     move $t2,$zero
+     conta:
+     lbu $t3,0($t1)
+     addiu $t1,$t1,1
+     bnez $t3,conta
+     addiu $t2,$t2,1
+     slti $t2,$t2,12
+     bnez $t2,cru
+     lui $t5,{hl(F+68)[0]}
+     addiu $t5,$t5,{hl(F+68)[1]}
+     addiu $t3,$zero,2
+     sb $t3,0($t5)
+     move $t0,$a1
+     move $t2,$zero
+     move $t3,$zero
+     addiu $t4,$zero,9
+     move $t6,$t5
+     junta:
+     slti $t7,$t3,7
+     beqz $t7,solta
+     nop
+     lbu $t1,0($t0)
+     move $t7,$zero
+     beqz $t1,soma
+     nop
+     addiu $t0,$t0,1
+     ori $t7,$t1,0x20
+     addiu $t7,$t7,-0x60
+     addiu $t8,$t7,-1
+     sltiu $t8,$t8,26
+     bnez $t8,soma
+     nop
+     addiu $t7,$zero,27
+     addiu $t8,$zero,0x20
+     beq $t1,$t8,soma
+     nop
+     addiu $t7,$zero,28
+     addiu $t8,$zero,0x2e
+     beq $t1,$t8,soma
+     nop
+     addiu $t7,$zero,29
+     addiu $t8,$zero,0x2d
+     beq $t1,$t8,soma
+     nop
+     addiu $t7,$zero,30
+     addiu $t8,$zero,0x27
+     bne $t1,$t8,cru
+     nop
+     soma:
+     sll $t2,$t2,5
+     or $t2,$t2,$t7
+     b junta
+     addiu $t3,$t3,5
+     solta:
+     addiu $t3,$t3,-7
+     srlv $t7,$t2,$t3
+     ori $t7,$t7,0x80
+     addiu $t6,$t6,1
+     sb $t7,0($t6)
+     addiu $t4,$t4,-1
+     bnez $t4,junta
+     nop
+     move $a1,$t5
+     cru:
      j 0x800cf2a0
      nop
     """,ini)
-    n=len(q(ini));c=q(ini+n)+bytes(dob)+bytes(36);print('editor',len(c),'de',fim-ini);assert len(c)<=fim-ini
+    n=len(q(ini));c=q(ini+n)+bytes(dob)+bytes(48);print('editor',len(c),'de',fim-ini);assert len(c)<=fim-ini
     s8[at(ini):at(fim)]=c.ljust(fim-ini,b'\0')
     W=[struct.unpack_from('<I',c,i)[0] for i in range(0,n,4)]
     abre=ini+4*(W.index(0x01000000|0,0) if 0 else next(i for i,w in enumerate(W) if w==0x3c08800e))
@@ -694,5 +751,8 @@ def editor(asm,s8,at):
         a=at(pc);assert s8[a:a+len(velho)]==velho,(hex(pc),bytes(s8[a:a+len(velho)]).hex());s8[a:a+len(novo)]=novo
     troca(0x800cf1c8,asm('jal 0x800cedac',0x800cf1c8)[:4],bytes(4))
     troca(0x800cf220,asm('jal 0x800cee5c',0x800cf220)[:4],asm(f'jal {ini}',0x800cf220)[:4])
+    # 12 letras no campo: contagem ao abrir e limite ao digitar
+    for pc,v,w in((0x800d7d70,10,12),(0x800d7064,10,12),(0x800d708c,11,13)):
+        a=at(pc);assert struct.unpack_from('<H',s8,a)[0]==v;struct.pack_into('<H',s8,a,w)
     a=at(0x800d7cf4);print('abre',bytes(s8[a:a+8]).hex());s8[a:a+8]=asm(f'jal {abre}\n nop',0x800d7cf4)[:8]
     troca(0x800d8970,asm('jal 0x800cf2a0',0x800d8970)[:4],asm(f'jal {grava}',0x800d8970)[:4])

@@ -59,13 +59,21 @@ def ops(a,b,tr,G):
         else:lit.append(b[i]);i+=1
     fim();return O
 A=open(R+'en/en.bin','rb');B=open(NOVO,'rb');S=[];nl=0
-for n,l,s in sorted(iso.lista(A),key=lambda x:x[1]):
+L=sorted(iso.lista(A),key=lambda x:x[1])
+for n,l,s in L:
     if not s or s>4e6:continue
-    q=-(-s//2048);a=iso.setor(A,l,q);b=iso.setor(B,l,q)
+    q=q0=-(-s//2048)
+    # setores livres depois do arquivo, quando ele cresceu
+    f=min([x[1] for x in L if x[1]>l and x[2]]+[l+q0+64])-l
+    if f>q0:
+        a=iso.setor(A,l,f);b=iso.setor(B,l,f)
+        while f>q0 and a[(f-1)*2048:f*2048]==b[(f-1)*2048:f*2048]:f-=1
+        q=f
+    a=iso.setor(A,l,q);b=iso.setor(B,l,q)
     if a==b:continue
     I=[];tr=[]
     if n.startswith('BIN/'):
-        ta=tabela(a);tb=tabela(b);assert len(ta)==len(tb)
+        bs=0x800c8000 if '/GDC_' in n else 0x800f0000;ta=tabela(a,bs);tb=tabela(b,bs);assert len(ta)==len(tb)
         for x,y in zip(ta,tb):
             assert x[:6]==y[:6]
             if x[1]!=10:continue
@@ -77,5 +85,5 @@ for n,l,s in sorted(iso.lista(A),key=lambda x:x[1]):
     G={}
     for p in range(len(a)-12):G.setdefault(a[p:p+12],[]).append(p)
     O=ops(a,b,tr,G);x=sum(len(o[1])*3//4 for o in O if o[0]=='l');nl+=x
-    S.append({'n':n,'t':s,'a':hashlib.sha1(a).hexdigest(),'d':hashlib.sha1(b).hexdigest(),'i':I,'o':O});print(n,len(O),'novos',x,'imagens',len(I))
+    S.append({'n':n,'t':s,'q':q,'a':hashlib.sha1(a).hexdigest(),'d':hashlib.sha1(b).hexdigest(),'i':I,'o':O});print(n,len(O),'novos',x,'imagens',len(I))
 j=json.dumps(S,separators=(',',':')).encode();z=zlib.compress(j,9);open('receita.b64','w').write(b64(z));print('total novo',nl,'receita',len(j),'->',len(z))

@@ -192,7 +192,8 @@ def tudo():
     import nomes_jogo;nomes_jogo.tudo(P,asm,at)
     z=P('ENDING.BIN');repoe('ENDING.BIN',z,{o:l1(clubes.FINAL[t]) for o,t in paises.maiusculas(z,0x4e8,0x63c).items()})
     for n in('SELECT.BIN','SELECT8.BIN','REPLAYS.BIN'):clubes.siglas(P(n))
-    for n,A in AR.items():N[n]=A.fecha(enc)
+    import functools;enc1=functools.lru_cache(None)(enc)
+    for n,A in AR.items():N[n]=A.fecha(enc1)
     return N
 def extras(P,arq,g,pos,at):
     import menusimg

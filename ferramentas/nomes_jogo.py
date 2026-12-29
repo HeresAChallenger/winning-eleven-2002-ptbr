@@ -4,9 +4,10 @@ RAIZ='/root/work/'
 BLOCO=0x801F3000   # memória livre acima do jogo: texto dos nomes longos
 AJUDA=0x801F2FF0+0x3010  # 0x801F6000: rotinas
 MAI=dict(zip('ÉÓÁÖÜ',(0xec,0xee,0xf2,0xf9,0xfb)))
-NOVAS='åæèëïñöøüä'
+NOVAS='åæèëïñöøüäð'   # ð guarda o desenho do ß
 FICA=set('áâãàéêíóôõúç'+NOVAS+'ÉÓÁÖÜ')
-def limpa(t):return ''.join(c if ord(c)<128 or c in FICA else unicodedata.normalize('NFD',c)[0] for c in t)
+def limpa(t):
+    t=t.replace('ß','ð');return ''.join(c if ord(c)<128 or c in FICA else unicodedata.normalize('NFD',c)[0] for c in t)
 def cod(t):return bytes(MAI.get(c,ord(c)) for c in limpa(t))
 def lista():
     N,E=json.load(open(RAIZ+'nomes/nomes_final.json'));return [x['r'] for x in N],[x['r'] for x in E]
@@ -21,6 +22,8 @@ def tudo(P,asm,at):
             if i<0:i=len(bl);bl.extend(s+b'\0')
             pos[s]=i
         i=pos[s];assert i<4096;return bytes((1,0x40+(i>>6),0x40+(i&63))).ljust(10,b'\0')
+    # nomes longos das versões já distribuídas ficam no mesmo lugar: os saves guardam essa posição
+    for t in json.load(open(RAIZ+'nomes/ordem_longos.json')):ent(t)
     T=[bytearray(ent(t)) for t in N];X=[ent(t) for t in E]
     k=0;q=bytes(bl)
     for e in T:
@@ -39,24 +42,39 @@ def tudo(P,asm,at):
         lug[z]=i
     print('nomes de fábrica',len(u),'de',fim-ini);assert len(u)<=fim-ini;c[ini:fim]=u.ljust(fim-ini,b'\0')
     for i,z in enumerate(S):struct.pack_into('<I',c,q+4*i,0x800fecd8+lug[z])
-    # rotina: se a palavra começa com 1, aponta para o texto longo
+    # se a palavra começa com 1, aponta para o texto longo; se começa com 2, abre o nome de 12 letras (nome12.py)
+    import nome12;comum,ABRE12=nome12.expansor(asm)
     def exp(r):return f'''
      lbu $at,0($%s)
      addiu $t9,$zero,1
-     bne $at,$t9,f%s
+     bne $at,$t9,d%s
+     addiu $t9,$zero,2
      lbu $at,1($%s)
      lbu $t9,2($%s)
      sll $at,$at,6
      addu $at,$at,$t9
      lui $t9,0x801f
      addu $at,$at,$t9
+     b f%s
      addiu $%s,$at,{0x3000-0x40*64-0x40}
+     d%s:
+     bne $at,$t9,f%s
+     nop
+     addiu $sp,$sp,-16
+     sw $ra,0($sp)
+     sw $a0,4($sp)
+     jal {ABRE12}
+     move $a0,$%s
+     lw $ra,0($sp)
+     lw $a0,4($sp)
+     addiu $sp,$sp,16
+     move $%s,$at
      f%s:'''.replace('%s',r)
     L={'h1':'lw $s1,8($s5)\n nop'+exp('s1'),'h2':'lw $s3,8($s4)\n nop'+exp('s3'),'h3':'lw $s0,8($s3)\n nop'+exp('s0'),
        'h4':exp('a1').lstrip(),'h5':exp('s0').lstrip()+'\n lbu $a1,0($s0)'}
-    end={};cod_='';p=AJUDA
+    end={};cod_=comum;p=AJUDA+len(comum)
     for n,c in L.items():
-        end[n]=p;b=asm(c+'\n jr $ra\n nop\n',p);cod_=(cod_ or b'')+b;p+=len(b)
+        end[n]=p;b=asm(c+'\n jr $ra\n nop\n',p);cod_+=b;p+=len(b)
     ini=0x80061b30;TAB=0x80055ff8
     W,Z=listas(asm,P('SELECT3.BIN'),at('SELECT3.BIN'),end['h4']);n=0
     for f in('SELECT3.BIN','SELECT4.BIN'):
@@ -111,7 +129,7 @@ def tudo(P,asm,at):
      nop
     ''',ini)
     n=len(boot(ini));b=boot(ini+n);assert len(b)==n
-    z=A(ini);assert not any(exe[z:z+n+len(cod_)]),'cauda ocupada';exe[z:z+n+len(cod_)]=b+cod_
+    print('ajuda',len(cod_),'cauda do executável',n+len(cod_),'de',len(exe)-A(ini));z=A(ini);assert not any(exe[z:z+n+len(cod_)]),'cauda ocupada';exe[z:z+n+len(cod_)]=b+cod_
     assert z+n+len(cod_)<=len(exe);struct.pack_into('<I',exe,0x10,ini)
     def liga(prog,pc,velho,h):
         d=P(prog);i=at(prog)(pc);w=struct.unpack_from('<I',d,i)[0];assert w==struct.unpack('<I',asm(velho,pc))[0],(prog,hex(pc),hex(w))
