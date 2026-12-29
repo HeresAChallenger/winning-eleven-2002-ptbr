@@ -1,0 +1,35 @@
+name: Nome de jogador ou clube
+description: Um jogador, clube ou seleção está com o nome errado
+title: "[Nome] "
+labels: [bug]
+body:
+  - type: input
+    id: time
+    attributes:
+      label: Time ou seleção
+    validations:
+      required: true
+  - type: input
+    id: atual
+    attributes:
+      label: Nome que aparece no jogo
+    validations:
+      required: true
+  - type: input
+    id: certo
+    attributes:
+      label: Nome certo
+    validations:
+      required: true
+  - type: textarea
+    id: fonte
+    attributes:
+      label: Como você sabe
+      description: Um link para a escalação da época ajuda muito.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      value: beta 5
+    validations:
+      required: true

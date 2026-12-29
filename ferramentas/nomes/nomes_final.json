@@ -1,0 +1,5739 @@
+[
+[
+{
+"r": "Given"
+},
+{
+"r": "Dunne"
+},
+{
+"r": "Staunton"
+},
+{
+"r": "Harte"
+},
+{
+"r": "Gary Kelly"
+},
+{
+"r": "Duff"
+},
+{
+"r": "Holland"
+},
+{
+"r": "Roy Keane"
+},
+{
+"r": "McAteer"
+},
+{
+"r": "Robbie Keane"
+},
+{
+"r": "Kilbane"
+},
+{
+"r": "Breen"
+},
+{
+"r": "Fleming"
+},
+{
+"r": "Carr"
+},
+{
+"r": "Finnan"
+},
+{
+"r": "Delap"
+},
+{
+"r": "Kinsella"
+},
+{
+"r": "Carsley"
+},
+{
+"r": "Quinn"
+},
+{
+"r": "Morrison"
+},
+{
+"r": "Connolly"
+},
+{
+"r": "Kiely"
+},
+{
+"r": "Alan Kelly"
+},
+{
+"r": "Sullivan"
+},
+{
+"r": "Weir"
+},
+{
+"r": "Hendry"
+},
+{
+"r": "Elliott"
+},
+{
+"r": "Boyd"
+},
+{
+"r": "Dailly"
+},
+{
+"r": "Cameron"
+},
+{
+"r": "Ferguson"
+},
+{
+"r": "Hutchison"
+},
+{
+"r": "Gallacher"
+},
+{
+"r": "McCann"
+},
+{
+"r": "Ritchie"
+},
+{
+"r": "O'Neil"
+},
+{
+"r": "Naysmith"
+},
+{
+"r": "Davidson"
+},
+{
+"r": "Holt"
+},
+{
+"r": "McNamara"
+},
+{
+"r": "Burley"
+},
+{
+"r": "Dodds"
+},
+{
+"r": "Johnston"
+},
+{
+"r": "Dickov"
+},
+{
+"r": "Gould"
+},
+{
+"r": "Douglas"
+},
+{
+"r": "Paul Jones"
+},
+{
+"r": "Coleman"
+},
+{
+"r": "Melville"
+},
+{
+"r": "Page"
+},
+{
+"r": "Delaney"
+},
+{
+"r": "John Robinson"
+},
+{
+"r": "Savage"
+},
+{
+"r": "Giggs"
+},
+{
+"r": "Speed"
+},
+{
+"r": "Blake"
+},
+{
+"r": "Hartson"
+},
+{
+"r": "Jenkins"
+},
+{
+"r": "Barnard"
+},
+{
+"r": "Symons"
+},
+{
+"r": "Andy Johnson"
+},
+{
+"r": "Simon Davies"
+},
+{
+"r": "Matthew Jones"
+},
+{
+"r": "Carl Robinson"
+},
+{
+"r": "Bellamy"
+},
+{
+"r": "Iwan Roberts"
+},
+{
+"r": "Gareth Roberts"
+},
+{
+"r": "Freestone"
+},
+{
+"r": "Ward"
+},
+{
+"r": "Seaman"
+},
+{
+"r": "Rio Ferdinand"
+},
+{
+"r": "Campbell"
+},
+{
+"r": "Ashley Cole"
+},
+{
+"r": "Gary Neville"
+},
+{
+"r": "Barmby"
+},
+{
+"r": "Scholes"
+},
+{
+"r": "Gerrard"
+},
+{
+"r": "Beckham"
+},
+{
+"r": "Owen"
+},
+{
+"r": "Heskey"
+},
+{
+"r": "Keown"
+},
+{
+"r": "Southgate"
+},
+{
+"r": "Phil Neville"
+},
+{
+"r": "Carragher"
+},
+{
+"r": "Lampard"
+},
+{
+"r": "Murphy"
+},
+{
+"r": "Sheringham"
+},
+{
+"r": "McManaman"
+},
+{
+"r": "Andy Cole"
+},
+{
+"r": "Fowler"
+},
+{
+"r": "Martyn"
+},
+{
+"r": "Wright"
+},
+{
+"r": "Ricardo"
+},
+{
+"r": "Jorge Costa"
+},
+{
+"r": "Fernando Couto"
+},
+{
+"r": "Rui Jorge"
+},
+{
+"r": "Frechaut"
+},
+{
+"r": "Petit"
+},
+{
+"r": "Capucho"
+},
+{
+"r": "Rui Costa"
+},
+{
+"r": "Pauleta"
+},
+{
+"r": "Conceição"
+},
+{
+"r": "Figo"
+},
+{
+"r": "Beto"
+},
+{
+"r": "Fernando Meira"
+},
+{
+"r": "Nélson"
+},
+{
+"r": "Secretário"
+},
+{
+"r": "Paulo Sousa"
+},
+{
+"r": "Bino"
+},
+{
+"r": "Simão"
+},
+{
+"r": "João Pinto"
+},
+{
+"r": "Sá Pinto"
+},
+{
+"r": "Nuno Gomes"
+},
+{
+"r": "Quim"
+},
+{
+"r": "Espinha"
+},
+{
+"r": "Casillas"
+},
+{
+"r": "Abelardo"
+},
+{
+"r": "Hierro"
+},
+{
+"r": "Sergi"
+},
+{
+"r": "Puyol"
+},
+{
+"r": "Guardiola"
+},
+{
+"r": "Helguera"
+},
+{
+"r": "Luis Enrique"
+},
+{
+"r": "Mendieta"
+},
+{
+"r": "Raúl"
+},
+{
+"r": "Morientes"
+},
+{
+"r": "Nadal"
+},
+{
+"r": "Manuel Pablo"
+},
+{
+"r": "Aranzábal"
+},
+{
+"r": "Xavi"
+},
+{
+"r": "Munitis"
+},
+{
+"r": "Valerón"
+},
+{
+"r": "Rubén Baraja"
+},
+{
+"r": "Víctor"
+},
+{
+"r": "Diego Tristán"
+},
+{
+"r": "Urzaiz"
+},
+{
+"r": "Cañizares"
+},
+{
+"r": "Esteban"
+},
+{
+"r": "Barthez"
+},
+{
+"r": "Desailly"
+},
+{
+"r": "Leboeuf"
+},
+{
+"r": "Lizarazu"
+},
+{
+"r": "Thuram"
+},
+{
+"r": "Petit"
+},
+{
+"r": "Vieira"
+},
+{
+"r": "Pires"
+},
+{
+"r": "Djorkaeff"
+},
+{
+"r": "Zidane"
+},
+{
+"r": "Henry"
+},
+{
+"r": "Christanval"
+},
+{
+"r": "Candela"
+},
+{
+"r": "Djetou"
+},
+{
+"r": "Makélélé"
+},
+{
+"r": "Micoud"
+},
+{
+"r": "Robert"
+},
+{
+"r": "Steve Marlet"
+},
+{
+"r": "Trezeguet"
+},
+{
+"r": "Wiltord"
+},
+{
+"r": "Anelka"
+},
+{
+"r": "Ramé"
+},
+{
+"r": "Coupet"
+},
+{
+"r": "De Vlieger"
+},
+{
+"r": "Van Meir"
+},
+{
+"r": "Valgaeren"
+},
+{
+"r": "Van Kerckhoven"
+},
+{
+"r": "Deflandre"
+},
+{
+"r": "Walem"
+},
+{
+"r": "Vanderhaeghe"
+},
+{
+"r": "Goor"
+},
+{
+"r": "Verheyen"
+},
+{
+"r": "Émile Mpenza"
+},
+{
+"r": "Wilmots"
+},
+{
+"r": "De Boeck"
+},
+{
+"r": "Jacky Peeters"
+},
+{
+"r": "Crasson"
+},
+{
+"r": "Hendrikx"
+},
+{
+"r": "Baseggio"
+},
+{
+"r": "Vermant"
+},
+{
+"r": "Simons"
+},
+{
+"r": "Boffin"
+},
+{
+"r": "Sonck"
+},
+{
+"r": "Bob Peeters"
+},
+{
+"r": "Herpoel"
+},
+{
+"r": "Moons"
+},
+{
+"r": "Van der Sar"
+},
+{
+"r": "Stam"
+},
+{
+"r": "Frank de Boer"
+},
+{
+"r": "Van Bronckhorst"
+},
+{
+"r": "Reiziger"
+},
+{
+"r": "Davids"
+},
+{
+"r": "Cocu"
+},
+{
+"r": "Kluivert"
+},
+{
+"r": "Van Nistelrooy"
+},
+{
+"r": "Zenden"
+},
+{
+"r": "Overmars"
+},
+{
+"r": "Hofland"
+},
+{
+"r": "Melchiot"
+},
+{
+"r": "Van Bommel"
+},
+{
+"r": "Boateng"
+},
+{
+"r": "Seedorf"
+},
+{
+"r": "Landzaat"
+},
+{
+"r": "Ronald de Boer"
+},
+{
+"r": "Hasselbaink"
+},
+{
+"r": "Van Hooijdonk"
+},
+{
+"r": "Makaay"
+},
+{
+"r": "Westerveld"
+},
+{
+"r": "Moens"
+},
+{
+"r": "Stiel"
+},
+{
+"r": "Murat Yakin"
+},
+{
+"r": "Quentin"
+},
+{
+"r": "Haas"
+},
+{
+"r": "Patrick Müller"
+},
+{
+"r": "Vogel"
+},
+{
+"r": "Comisetti"
+},
+{
+"r": "Sesa"
+},
+{
+"r": "Sforza"
+},
+{
+"r": "Hakan Yakin"
+},
+{
+"r": "Türkyilmaz"
+},
+{
+"r": "Berner"
+},
+{
+"r": "Zellweger"
+},
+{
+"r": "Mazzarelli"
+},
+{
+"r": "Zwyssig"
+},
+{
+"r": "Cantaluppi"
+},
+{
+"r": "Di Jorio"
+},
+{
+"r": "Celestini"
+},
+{
+"r": "Chapuisat"
+},
+{
+"r": "Lombardo"
+},
+{
+"r": "Alexandre Rey"
+},
+{
+"r": "Pascolo"
+},
+{
+"r": "Zuberbühler"
+},
+{
+"r": "Buffon"
+},
+{
+"r": "Maldini"
+},
+{
+"r": "Nesta"
+},
+{
+"r": "Fabio Cannavaro"
+},
+{
+"r": "Tacchinardi"
+},
+{
+"r": "Tommasi"
+},
+{
+"r": "Coco"
+},
+{
+"r": "Zambrotta"
+},
+{
+"r": "Totti"
+},
+{
+"r": "Del Piero"
+},
+{
+"r": "Vieri"
+},
+{
+"r": "Iuliano"
+},
+{
+"r": "Materazzi"
+},
+{
+"r": "Pancaro"
+},
+{
+"r": "Di Biagio"
+},
+{
+"r": "Albertini"
+},
+{
+"r": "Gattuso"
+},
+{
+"r": "Fiore"
+},
+{
+"r": "Montella"
+},
+{
+"r": "Filippo Inzaghi"
+},
+{
+"r": "Delvecchio"
+},
+{
+"r": "Toldo"
+},
+{
+"r": "Abbiati"
+},
+{
+"r": "Srnicek"
+},
+{
+"r": "Grygera"
+},
+{
+"r": "Novotny"
+},
+{
+"r": "Repka"
+},
+{
+"r": "Galasek"
+},
+{
+"r": "Nedved"
+},
+{
+"r": "Poborsky"
+},
+{
+"r": "Berger"
+},
+{
+"r": "Rosicky"
+},
+{
+"r": "Koller"
+},
+{
+"r": "Lokvenc"
+},
+{
+"r": "Rada"
+},
+{
+"r": "Johana"
+},
+{
+"r": "Ujfalusi"
+},
+{
+"r": "Tyce"
+},
+{
+"r": "Jankulovski"
+},
+{
+"r": "Baranek"
+},
+{
+"r": "Jarosik"
+},
+{
+"r": "Smicer"
+},
+{
+"r": "Sionko"
+},
+{
+"r": "Baros"
+},
+{
+"r": "Maier"
+},
+{
+"r": "Cech"
+},
+{
+"r": "Kahn"
+},
+{
+"r": "Linke"
+},
+{
+"r": "Nowotny"
+},
+{
+"r": "Rehmer"
+},
+{
+"r": "Hamann"
+},
+{
+"r": "Ramelow"
+},
+{
+"r": "Ziege"
+},
+{
+"r": "Schneider"
+},
+{
+"r": "Ballack"
+},
+{
+"r": "Neuville"
+},
+{
+"r": "Jancker"
+},
+{
+"r": "Wörns"
+},
+{
+"r": "Kehl"
+},
+{
+"r": "Baumann"
+},
+{
+"r": "Böhme"
+},
+{
+"r": "Ricken"
+},
+{
+"r": "Asamoah"
+},
+{
+"r": "Deisler"
+},
+{
+"r": "Scholl"
+},
+{
+"r": "Klose"
+},
+{
+"r": "Zickler"
+},
+{
+"r": "Lehmann"
+},
+{
+"r": "Butt"
+},
+{
+"r": "Sørensen"
+},
+{
+"r": "Martin Laursen"
+},
+{
+"r": "Henriksen"
+},
+{
+"r": "Heintze"
+},
+{
+"r": "Helveg"
+},
+{
+"r": "Gravesen"
+},
+{
+"r": "Grønkjær"
+},
+{
+"r": "Tøfting"
+},
+{
+"r": "Rommedahl"
+},
+{
+"r": "Sand"
+},
+{
+"r": "Tomasson"
+},
+{
+"r": "Jacob Laursen"
+},
+{
+"r": "Niclas Jensen"
+},
+{
+"r": "Lustü"
+},
+{
+"r": "Allan Nielsen"
+},
+{
+"r": "Brian Nielsen"
+},
+{
+"r": "Goldbæk"
+},
+{
+"r": "Bisgaard"
+},
+{
+"r": "Jørgensen"
+},
+{
+"r": "Michaelsen"
+},
+{
+"r": "Claus Jensen"
+},
+{
+"r": "Madsen"
+},
+{
+"r": "Kjær"
+},
+{
+"r": "Myhre"
+},
+{
+"r": "Johnsen"
+},
+{
+"r": "Berg"
+},
+{
+"r": "Bergdølmo"
+},
+{
+"r": "Basma"
+},
+{
+"r": "Leonhardsen"
+},
+{
+"r": "Mykland"
+},
+{
+"r": "Eirik Bakke"
+},
+{
+"r": "Carew"
+},
+{
+"r": "Solskjær"
+},
+{
+"r": "Iversen"
+},
+{
+"r": "Andersen"
+},
+{
+"r": "Bragstad"
+},
+{
+"r": "Hoftun"
+},
+{
+"r": "Rushfeldt"
+},
+{
+"r": "Riise"
+},
+{
+"r": "Rudi"
+},
+{
+"r": "Riseth"
+},
+{
+"r": "Strand"
+},
+{
+"r": "Flo"
+},
+{
+"r": "Sørensen"
+},
+{
+"r": "Morten Bakke"
+},
+{
+"r": "Baardsen"
+},
+{
+"r": "Hedman"
+},
+{
+"r": "Saarenpää"
+},
+{
+"r": "Patrik Andersson"
+},
+{
+"r": "Mellberg"
+},
+{
+"r": "Kåmark"
+},
+{
+"r": "Ljungberg"
+},
+{
+"r": "Linderoth"
+},
+{
+"r": "Daniel Andersson"
+},
+{
+"r": "Alexandersson"
+},
+{
+"r": "Larsson"
+},
+{
+"r": "Allbäck"
+},
+{
+"r": "C. Andersson"
+},
+{
+"r": "Björklund"
+},
+{
+"r": "Lucic"
+},
+{
+"r": "Mjällby"
+},
+{
+"r": "Svensson"
+},
+{
+"r": "Mild"
+},
+{
+"r": "Andreas Andersson"
+},
+{
+"r": "Ibrahimovic"
+},
+{
+"r": "Jonson"
+},
+{
+"r": "Osmanovski"
+},
+{
+"r": "Kihlstedt"
+},
+{
+"r": "Asper"
+},
+{
+"r": "Niemi"
+},
+{
+"r": "Tihinen"
+},
+{
+"r": "Hyypiä"
+},
+{
+"r": "Helin"
+},
+{
+"r": "Saarinen"
+},
+{
+"r": "Valakari"
+},
+{
+"r": "Nurmela"
+},
+{
+"r": "Wiss"
+},
+{
+"r": "Litmanen"
+},
+{
+"r": "Kolkka"
+},
+{
+"r": "Forssell"
+},
+{
+"r": "Ylönen"
+},
+{
+"r": "Penttilä"
+},
+{
+"r": "Turpeinen"
+},
+{
+"r": "Reini"
+},
+{
+"r": "Riihilahti"
+},
+{
+"r": "Kuivasto"
+},
+{
+"r": "Nylund"
+},
+{
+"r": "Johansson"
+},
+{
+"r": "Kuqi"
+},
+{
+"r": "Kottila"
+},
+{
+"r": "Enckelman"
+},
+{
+"r": "Jääskeläinen"
+},
+{
+"r": "Dudek"
+},
+{
+"r": "Klos"
+},
+{
+"r": "Waldoch"
+},
+{
+"r": "Michal Zewlakow"
+},
+{
+"r": "Zielinski"
+},
+{
+"r": "Krzynowek"
+},
+{
+"r": "Karwan"
+},
+{
+"r": "Swierczewski"
+},
+{
+"r": "Kaluzny"
+},
+{
+"r": "Juskowiak"
+},
+{
+"r": "Olisadebe"
+},
+{
+"r": "Rzasa"
+},
+{
+"r": "Kukielka"
+},
+{
+"r": "Hajto"
+},
+{
+"r": "Kozminski"
+},
+{
+"r": "Bak"
+},
+{
+"r": "Zdebel"
+},
+{
+"r": "Kielbowicz"
+},
+{
+"r": "Marcin Zewlakow"
+},
+{
+"r": "Gilewicz"
+},
+{
+"r": "Kryszalowicz"
+},
+{
+"r": "Matysek"
+},
+{
+"r": "Wierzchowski"
+},
+{
+"r": "König"
+},
+{
+"r": "Karhan"
+},
+{
+"r": "Sobona"
+},
+{
+"r": "Greško"
+},
+{
+"r": "Timko"
+},
+{
+"r": "Moravčík"
+},
+{
+"r": "Suchančok"
+},
+{
+"r": "Balis"
+},
+{
+"r": "Leitner"
+},
+{
+"r": "Jancula"
+},
+{
+"r": "Szilárd Németh"
+},
+{
+"r": "Kratochvil"
+},
+{
+"r": "Dzúrik"
+},
+{
+"r": "Demo"
+},
+{
+"r": "Sedlák"
+},
+{
+"r": "Valachovič"
+},
+{
+"r": "Ujlaky"
+},
+{
+"r": "Pinte"
+},
+{
+"r": "Meszároš"
+},
+{
+"r": "Prohaszka"
+},
+{
+"r": "Peter Németh"
+},
+{
+"r": "Susko"
+},
+{
+"r": "Hýll"
+},
+{
+"r": "Wohlfahrt"
+},
+{
+"r": "Hiden"
+},
+{
+"r": "Hatz"
+},
+{
+"r": "Baur"
+},
+{
+"r": "Stranzl"
+},
+{
+"r": "Kirchler"
+},
+{
+"r": "Kühbauer"
+},
+{
+"r": "Flögel"
+},
+{
+"r": "Herzog"
+},
+{
+"r": "Brunmayr"
+},
+{
+"r": "Mayrleb"
+},
+{
+"r": "Winklhofer"
+},
+{
+"r": "Dospel"
+},
+{
+"r": "Schopp"
+},
+{
+"r": "Hörtnagl"
+},
+{
+"r": "Cerny"
+},
+{
+"r": "Wagner"
+},
+{
+"r": "Kitzbichler"
+},
+{
+"r": "Weissenberger"
+},
+{
+"r": "Kocijan"
+},
+{
+"r": "Mario Haas"
+},
+{
+"r": "Schicklgruber"
+},
+{
+"r": "Manninger"
+},
+{
+"r": "Király"
+},
+{
+"r": "Mátyus"
+},
+{
+"r": "Sebök"
+},
+{
+"r": "Csaba Fehér"
+},
+{
+"r": "Halmai"
+},
+{
+"r": "Hamar"
+},
+{
+"r": "Korsós"
+},
+{
+"r": "Illés"
+},
+{
+"r": "Lisztes"
+},
+{
+"r": "Tököli"
+},
+{
+"r": "Horváth"
+},
+{
+"r": "Juhár"
+},
+{
+"r": "Bodnár"
+},
+{
+"r": "Lendvai"
+},
+{
+"r": "Petö"
+},
+{
+"r": "Dvéri"
+},
+{
+"r": "Rósa"
+},
+{
+"r": "Miklós Fehér"
+},
+{
+"r": "Dombi"
+},
+{
+"r": "Nagy"
+},
+{
+"r": "Klausz"
+},
+{
+"r": "Sáfár"
+},
+{
+"r": "Babos"
+},
+{
+"r": "Simeunovic"
+},
+{
+"r": "Galic"
+},
+{
+"r": "Milinovic"
+},
+{
+"r": "Vugdalic"
+},
+{
+"r": "Pavlin"
+},
+{
+"r": "Ceh"
+},
+{
+"r": "Karic"
+},
+{
+"r": "Novak"
+},
+{
+"r": "Zahovic"
+},
+{
+"r": "Osterc"
+},
+{
+"r": "Acimovic"
+},
+{
+"r": "Knavs"
+},
+{
+"r": "Bulajic"
+},
+{
+"r": "Pavlovic"
+},
+{
+"r": "Tavcar"
+},
+{
+"r": "Rudonja"
+},
+{
+"r": "Zlogar"
+},
+{
+"r": "Gajser"
+},
+{
+"r": "Siljak"
+},
+{
+"r": "Udovic"
+},
+{
+"r": "Cimirotic"
+},
+{
+"r": "Nemec"
+},
+{
+"r": "Dabanovic"
+},
+{
+"r": "Pletikosa"
+},
+{
+"r": "Robert Kovac"
+},
+{
+"r": "Stimac"
+},
+{
+"r": "Tomas"
+},
+{
+"r": "Soldo"
+},
+{
+"r": "Jarni"
+},
+{
+"r": "Stanic"
+},
+{
+"r": "Prosinecki"
+},
+{
+"r": "Niko Kovac"
+},
+{
+"r": "Boksic"
+},
+{
+"r": "Balaban"
+},
+{
+"r": "Dario Simic"
+},
+{
+"r": "Tudor"
+},
+{
+"r": "Igor Cvitanovic"
+},
+{
+"r": "Vranjes"
+},
+{
+"r": "Biscan"
+},
+{
+"r": "Zivkovic"
+},
+{
+"r": "Saric"
+},
+{
+"r": "Jurcic"
+},
+{
+"r": "Vugrinec"
+},
+{
+"r": "Suker"
+},
+{
+"r": "Pavlović"
+},
+{
+"r": "Butina"
+},
+{
+"r": "Stevanović"
+},
+{
+"r": "Djorovic"
+},
+{
+"r": "Mihajlovic"
+},
+{
+"r": "Djukic"
+},
+{
+"r": "Mirkovic"
+},
+{
+"r": "Djordjevic"
+},
+{
+"r": "Drulovic"
+},
+{
+"r": "Dejan Stankovic"
+},
+{
+"r": "Lazetic"
+},
+{
+"r": "Milosevic"
+},
+{
+"r": "Kezman"
+},
+{
+"r": "Bunjevcevic"
+},
+{
+"r": "Obradovic"
+},
+{
+"r": "Dudic"
+},
+{
+"r": "Sakić"
+},
+{
+"r": "Jokanovic"
+},
+{
+"r": "Savić"
+},
+{
+"r": "Ilic"
+},
+{
+"r": "Jugovic"
+},
+{
+"r": "Mijatovic"
+},
+{
+"r": "Kovacevic"
+},
+{
+"r": "Kralj"
+},
+{
+"r": "Cicovic"
+},
+{
+"r": "Stelea"
+},
+{
+"r": "Belodedici"
+},
+{
+"r": "Ciobotariu"
+},
+{
+"r": "Filipescu"
+},
+{
+"r": "Galca"
+},
+{
+"r": "Dorinel Munteanu"
+},
+{
+"r": "Chivu"
+},
+{
+"r": "Contra"
+},
+{
+"r": "Catalin Munteanu"
+},
+{
+"r": "Ilie"
+},
+{
+"r": "Mutu"
+},
+{
+"r": "Popescu"
+},
+{
+"r": "Haldan"
+},
+{
+"r": "Lincar"
+},
+{
+"r": "Petrescu"
+},
+{
+"r": "Petre"
+},
+{
+"r": "Rosu"
+},
+{
+"r": "Lupescu"
+},
+{
+"r": "Moldovan"
+},
+{
+"r": "Vladoiu"
+},
+{
+"r": "Ganea"
+},
+{
+"r": "Lobont"
+},
+{
+"r": "Vintila"
+},
+{
+"r": "Zdravkov"
+},
+{
+"r": "Pazin"
+},
+{
+"r": "Markov"
+},
+{
+"r": "Biser Ivanov"
+},
+{
+"r": "Peev"
+},
+{
+"r": "Stilian Petrov"
+},
+{
+"r": "Milen Petkov"
+},
+{
+"r": "Iliev"
+},
+{
+"r": "Balakov"
+},
+{
+"r": "Georgi Ivanov"
+},
+{
+"r": "Berbatov"
+},
+{
+"r": "Kirilov"
+},
+{
+"r": "Ivaylo Petkov"
+},
+{
+"r": "Kishishev"
+},
+{
+"r": "Tomash"
+},
+{
+"r": "Stoyanov"
+},
+{
+"r": "Topuzakov"
+},
+{
+"r": "Martin Petrov"
+},
+{
+"r": "Todorov"
+},
+{
+"r": "Marian Hristov"
+},
+{
+"r": "Yovov"
+},
+{
+"r": "Ivankov"
+},
+{
+"r": "Gospodinov"
+},
+{
+"r": "Nikopolidis"
+},
+{
+"r": "Patsatzoglou"
+},
+{
+"r": "Dabizas"
+},
+{
+"r": "Konstantinidis"
+},
+{
+"r": "Zagorakis"
+},
+{
+"r": "Poursanidis"
+},
+{
+"r": "Georgatos"
+},
+{
+"r": "Georgiadis"
+},
+{
+"r": "Tsiartas"
+},
+{
+"r": "Machlas"
+},
+{
+"r": "Vryzas"
+},
+{
+"r": "Goumas"
+},
+{
+"r": "Venetidis"
+},
+{
+"r": "Amanatidis"
+},
+{
+"r": "Lakis"
+},
+{
+"r": "Mavrogenidis"
+},
+{
+"r": "Karagounis"
+},
+{
+"r": "Basinas"
+},
+{
+"r": "Zikos"
+},
+{
+"r": "Niniadis"
+},
+{
+"r": "Choutos"
+},
+{
+"r": "Liberopoulos"
+},
+{
+"r": "Eleftheropoulos"
+},
+{
+"r": "Rüstü"
+},
+{
+"r": "Alpay"
+},
+{
+"r": "Ümit Özat"
+},
+{
+"r": "Fatih"
+},
+{
+"r": "Tugay"
+},
+{
+"r": "Abdullah"
+},
+{
+"r": "Ümit Davala"
+},
+{
+"r": "Bastürk"
+},
+{
+"r": "Okan"
+},
+{
+"r": "Hasan Sas"
+},
+{
+"r": "Hakan Sükür"
+},
+{
+"r": "Bülent"
+},
+{
+"r": "Ogün"
+},
+{
+"r": "Ergün Penbe"
+},
+{
+"r": "Tayfur"
+},
+{
+"r": "Hakan Ünsal"
+},
+{
+"r": "Nihat"
+},
+{
+"r": "Sergen"
+},
+{
+"r": "Emre Belözoglu"
+},
+{
+"r": "Arif"
+},
+{
+"r": "Mansiz"
+},
+{
+"r": "Ömer"
+},
+{
+"r": "Aktas"
+},
+{
+"r": "Levytskyi"
+},
+{
+"r": "Vashchuk"
+},
+{
+"r": "Holovko"
+},
+{
+"r": "Nesmachnyi"
+},
+{
+"r": "Luzhnyi"
+},
+{
+"r": "Parfenov"
+},
+{
+"r": "Tymoshchuk"
+},
+{
+"r": "Zubov"
+},
+{
+"r": "Skrypnyk"
+},
+{
+"r": "Shevchenko"
+},
+{
+"r": "Vorobey"
+},
+{
+"r": "Fedorov"
+},
+{
+"r": "Starostyak"
+},
+{
+"r": "Popov"
+},
+{
+"r": "Kovalyov"
+},
+{
+"r": "Yashkin"
+},
+{
+"r": "Husin"
+},
+{
+"r": "Serebrennikov"
+},
+{
+"r": "Rebrov"
+},
+{
+"r": "Melashchenko"
+},
+{
+"r": "Skachenko"
+},
+{
+"r": "Kernozenko"
+},
+{
+"r": "Shovkovskyi"
+},
+{
+"r": "Nigmatullin"
+},
+{
+"r": "Onopko"
+},
+{
+"r": "Chugainov"
+},
+{
+"r": "Kovtun"
+},
+{
+"r": "Smertin"
+},
+{
+"r": "Alenichev"
+},
+{
+"r": "Khokhlov"
+},
+{
+"r": "Mostovoi"
+},
+{
+"r": "Karpin"
+},
+{
+"r": "Titov"
+},
+{
+"r": "Beschastnykh"
+},
+{
+"r": "Nikiforov"
+},
+{
+"r": "Tetradze"
+},
+{
+"r": "Drozdov"
+},
+{
+"r": "Khlestov"
+},
+{
+"r": "Daev"
+},
+{
+"r": "Gusev"
+},
+{
+"r": "Izmailov"
+},
+{
+"r": "Sergei Semak"
+},
+{
+"r": "Panov"
+},
+{
+"r": "Buznikin"
+},
+{
+"r": "Filimonov"
+},
+{
+"r": "Dmitri Kharine"
+},
+{
+"r": "Fouhami"
+},
+{
+"r": "Ouaddou"
+},
+{
+"r": "Benmahmoud"
+},
+{
+"r": "El Hadrioui"
+},
+{
+"r": "Amzine"
+},
+{
+"r": "Naybet"
+},
+{
+"r": "Hdioud"
+},
+{
+"r": "Hadji"
+},
+{
+"r": "Ramzi"
+},
+{
+"r": "Bassir"
+},
+{
+"r": "Hadda"
+},
+{
+"r": "Neqrouz"
+},
+{
+"r": "El Karkouri"
+},
+{
+"r": "Saber"
+},
+{
+"r": "Abrami"
+},
+{
+"r": "Chippo"
+},
+{
+"r": "El Khalej"
+},
+{
+"r": "Chiba"
+},
+{
+"r": "Sellami"
+},
+{
+"r": "Bahja"
+},
+{
+"r": "Zerouali"
+},
+{
+"r": "Zaza"
+},
+{
+"r": "Benzekri"
+},
+{
+"r": "El Ouaer"
+},
+{
+"r": "Sami Trabelsi"
+},
+{
+"r": "Jaïdi"
+},
+{
+"r": "Badra"
+},
+{
+"r": "Chihi"
+},
+{
+"r": "Bouzaiene"
+},
+{
+"r": "Thabet"
+},
+{
+"r": "Kanzari"
+},
+{
+"r": "Beya"
+},
+{
+"r": "Jaziri"
+},
+{
+"r": "Zitouni"
+},
+{
+"r": "Bouazizi"
+},
+{
+"r": "Boukadida"
+},
+{
+"r": "Hatem Trabelsi"
+},
+{
+"r": "Ghodhbane"
+},
+{
+"r": "Clayton"
+},
+{
+"r": "Gabsi"
+},
+{
+"r": "Souayah"
+},
+{
+"r": "Sellimi"
+},
+{
+"r": "Mhadhebi"
+},
+{
+"r": "Ben Slimane"
+},
+{
+"r": "Salhi"
+},
+{
+"r": "Bedoui"
+},
+{
+"r": "El-Sayed"
+},
+{
+"r": "El-Saqqa"
+},
+{
+"r": "Ibrahim Hassan"
+},
+{
+"r": "Emara"
+},
+{
+"r": "Ramzy"
+},
+{
+"r": "Sabry"
+},
+{
+"r": "Mido"
+},
+{
+"r": "Ibrahim Said"
+},
+{
+"r": "Ahmed Hassan"
+},
+{
+"r": "Emam"
+},
+{
+"r": "Hossam Hassan"
+},
+{
+"r": "Kamouna"
+},
+{
+"r": "Youssef"
+},
+{
+"r": "Abdel Moneim"
+},
+{
+"r": "Hanafy"
+},
+{
+"r": "Khashaba"
+},
+{
+"r": "Radwan"
+},
+{
+"r": "Abdel Halim"
+},
+{
+"r": "Tarek El-Said"
+},
+{
+"r": "Hosny"
+},
+{
+"r": "Farouk"
+},
+{
+"r": "Abdel Wahed"
+},
+{
+"r": "El-Hadary"
+},
+{
+"r": "Shorunmu"
+},
+{
+"r": "West"
+},
+{
+"r": "Udeze"
+},
+{
+"r": "Yobo"
+},
+{
+"r": "Okpara"
+},
+{
+"r": "Oliseh"
+},
+{
+"r": "Lawal"
+},
+{
+"r": "Babangida"
+},
+{
+"r": "Okocha"
+},
+{
+"r": "Nwankwo Kanu"
+},
+{
+"r": "Agali"
+},
+{
+"r": "Sodje"
+},
+{
+"r": "Chris Kanu"
+},
+{
+"r": "Babayaro"
+},
+{
+"r": "Oparaku"
+},
+{
+"r": "Ojigwe"
+},
+{
+"r": "Finidi"
+},
+{
+"r": "Oruma"
+},
+{
+"r": "Akpoborie"
+},
+{
+"r": "Aghahowa"
+},
+{
+"r": "Ikedia"
+},
+{
+"r": "Egbo"
+},
+{
+"r": "Akanji"
+},
+{
+"r": "Boukar"
+},
+{
+"r": "Njanka"
+},
+{
+"r": "Kalla"
+},
+{
+"r": "Song"
+},
+{
+"r": "Foé"
+},
+{
+"r": "Womé"
+},
+{
+"r": "Geremi Njitap"
+},
+{
+"r": "Olembé"
+},
+{
+"r": "Lauren Etame"
+},
+{
+"r": "Eto'o"
+},
+{
+"r": "Mboma"
+},
+{
+"r": "Pensée"
+},
+{
+"r": "Elanga"
+},
+{
+"r": "Hamga"
+},
+{
+"r": "Mettomo"
+},
+{
+"r": "Tchoutang"
+},
+{
+"r": "Ndo"
+},
+{
+"r": "Angibeaud"
+},
+{
+"r": "Ndiefi"
+},
+{
+"r": "Simo"
+},
+{
+"r": "Job"
+},
+{
+"r": "Songo'o"
+},
+{
+"r": "Kameni"
+},
+{
+"r": "Vonk"
+},
+{
+"r": "Schoeman"
+},
+{
+"r": "Issa"
+},
+{
+"r": "Carnell"
+},
+{
+"r": "Mokoena"
+},
+{
+"r": "Buckley"
+},
+{
+"r": "Fortune"
+},
+{
+"r": "Ngobe"
+},
+{
+"r": "Zuma"
+},
+{
+"r": "Bartlett"
+},
+{
+"r": "Nomvethe"
+},
+{
+"r": "Fish"
+},
+{
+"r": "Radebe"
+},
+{
+"r": "Tinkler"
+},
+{
+"r": "Phiri"
+},
+{
+"r": "Mngomeni"
+},
+{
+"r": "Bapela"
+},
+{
+"r": "Sapula"
+},
+{
+"r": "Ndlanya"
+},
+{
+"r": "McCarthy"
+},
+{
+"r": "Masinga"
+},
+{
+"r": "Arendse"
+},
+{
+"r": "Marlin"
+},
+{
+"r": "Sylva"
+},
+{
+"r": "Diatta"
+},
+{
+"r": "Aliou Cissé"
+},
+{
+"r": "N'Dour"
+},
+{
+"r": "Daf"
+},
+{
+"r": "Fadiga"
+},
+{
+"r": "Sarr"
+},
+{
+"r": "Diao"
+},
+{
+"r": "Makhtar N'Diaye"
+},
+{
+"r": "Henri Camara"
+},
+{
+"r": "Diouf"
+},
+{
+"r": "Malick Diop"
+},
+{
+"r": "Coly"
+},
+{
+"r": "Sidy Ba"
+},
+{
+"r": "Camara"
+},
+{
+"r": "Moussa N'Diaye"
+},
+{
+"r": "Amdy Faye"
+},
+{
+"r": "Fary Faye"
+},
+{
+"r": "Amara Traoré"
+},
+{
+"r": "Thiaw"
+},
+{
+"r": "Souleymane Camara"
+},
+{
+"r": "Omar Diallo"
+},
+{
+"r": "Ndiour"
+},
+{
+"r": "Keller"
+},
+{
+"r": "Regis"
+},
+{
+"r": "Llamosa"
+},
+{
+"r": "Agoos"
+},
+{
+"r": "Cobi Jones"
+},
+{
+"r": "O'Brien"
+},
+{
+"r": "Armas"
+},
+{
+"r": "Reyna"
+},
+{
+"r": "Stewart"
+},
+{
+"r": "Donovan"
+},
+{
+"r": "Moore"
+},
+{
+"r": "Pope"
+},
+{
+"r": "Bocanegra"
+},
+{
+"r": "Cherundolo"
+},
+{
+"r": "Beasley"
+},
+{
+"r": "Mathis"
+},
+{
+"r": "Lewis"
+},
+{
+"r": "Sanneh"
+},
+{
+"r": "Kirovski"
+},
+{
+"r": "Wolff"
+},
+{
+"r": "Razov"
+},
+{
+"r": "Rimando"
+},
+{
+"r": "Thornton"
+},
+{
+"r": "Óscar Pérez"
+},
+{
+"r": "Rafael Márquez"
+},
+{
+"r": "Claudio Suárez"
+},
+{
+"r": "Vidrio"
+},
+{
+"r": "Torrado"
+},
+{
+"r": "Ramón Morales"
+},
+{
+"r": "Rodríguez"
+},
+{
+"r": "García Aspe"
+},
+{
+"r": "Arellano"
+},
+{
+"r": "Palencia"
+},
+{
+"r": "Blanco"
+},
+{
+"r": "Brown"
+},
+{
+"r": "Saavedra"
+},
+{
+"r": "Almaguer"
+},
+{
+"r": "Mercado"
+},
+{
+"r": "Zepeda"
+},
+{
+"r": "García"
+},
+{
+"r": "Johan Rodríguez"
+},
+{
+"r": "Victorino"
+},
+{
+"r": "Borgetti"
+},
+{
+"r": "Zague"
+},
+{
+"r": "Oswaldo Sánchez"
+},
+{
+"r": "Campos"
+},
+{
+"r": "Lonnis"
+},
+{
+"r": "Martínez"
+},
+{
+"r": "Marín"
+},
+{
+"r": "Reynaldo Parks"
+},
+{
+"r": "Solís"
+},
+{
+"r": "Centeno"
+},
+{
+"r": "Castro"
+},
+{
+"r": "Drummond"
+},
+{
+"r": "Fonseca"
+},
+{
+"r": "Rónald Gómez"
+},
+{
+"r": "Wanchope"
+},
+{
+"r": "Jara"
+},
+{
+"r": "Arias"
+},
+{
+"r": "Berry"
+},
+{
+"r": "Cordero"
+},
+{
+"r": "Wílmer López"
+},
+{
+"r": "Wallace"
+},
+{
+"r": "Bryce"
+},
+{
+"r": "Medford"
+},
+{
+"r": "Sunsing"
+},
+{
+"r": "Winston Parks"
+},
+{
+"r": "González"
+},
+{
+"r": "Morgan"
+},
+{
+"r": "Óscar Córdoba"
+},
+{
+"r": "Iván Córdoba"
+},
+{
+"r": "Yepes"
+},
+{
+"r": "Bedoya"
+},
+{
+"r": "Serna"
+},
+{
+"r": "Bolaño"
+},
+{
+"r": "Grisales"
+},
+{
+"r": "Valentierra"
+},
+{
+"r": "Aristizábal"
+},
+{
+"r": "Ángel"
+},
+{
+"r": "Asprilla"
+},
+{
+"r": "Bermúdez"
+},
+{
+"r": "Ortegón"
+},
+{
+"r": "Dinas"
+},
+{
+"r": "Martínez"
+},
+{
+"r": "Viveros"
+},
+{
+"r": "Quintana"
+},
+{
+"r": "Oviedo"
+},
+{
+"r": "Morantes"
+},
+{
+"r": "Bonilla"
+},
+{
+"r": "Castillo"
+},
+{
+"r": "Mondragón"
+},
+{
+"r": "Calero"
+},
+{
+"r": "Marcos"
+},
+{
+"r": "Edmílson"
+},
+{
+"r": "Lúcio"
+},
+{
+"r": "Roque Júnior"
+},
+{
+"r": "Emerson"
+},
+{
+"r": "Vampeta"
+},
+{
+"r": "Roberto Carlos"
+},
+{
+"r": "Cafu"
+},
+{
+"r": "Rivaldo"
+},
+{
+"r": "Edílson"
+},
+{
+"r": "Luizão"
+},
+{
+"r": "Antônio Carlos"
+},
+{
+"r": "Júnior"
+},
+{
+"r": "Evanílson"
+},
+{
+"r": "Mauro Silva"
+},
+{
+"r": "Juninho"
+},
+{
+"r": "Alex"
+},
+{
+"r": "Leonardo"
+},
+{
+"r": "Denílson"
+},
+{
+"r": "Élber"
+},
+{
+"r": "Ronaldo"
+},
+{
+"r": "Dida"
+},
+{
+"r": "Rogério Ceni"
+},
+{
+"r": "Miranda"
+},
+{
+"r": "Rebosio"
+},
+{
+"r": "Pajuelo"
+},
+{
+"r": "Huamán"
+},
+{
+"r": "Jorge Soto"
+},
+{
+"r": "Del Solar"
+},
+{
+"r": "Jayo"
+},
+{
+"r": "Palacios"
+},
+{
+"r": "Solano"
+},
+{
+"r": "Mendoza"
+},
+{
+"r": "Pizarro"
+},
+{
+"r": "José Soto"
+},
+{
+"r": "Marengo"
+},
+{
+"r": "Olivares"
+},
+{
+"r": "Pereda"
+},
+{
+"r": "Ciurlizza"
+},
+{
+"r": "Soria"
+},
+{
+"r": "Maldonado"
+},
+{
+"r": "Holsen"
+},
+{
+"r": "Lobatón"
+},
+{
+"r": "Zúñiga"
+},
+{
+"r": "Butrón"
+},
+{
+"r": "Ibáñez"
+},
+{
+"r": "Nelson Tapia"
+},
+{
+"r": "Torres"
+},
+{
+"r": "Vargas"
+},
+{
+"r": "Contreras"
+},
+{
+"r": "Villarroel"
+},
+{
+"r": "Tello"
+},
+{
+"r": "Galdames"
+},
+{
+"r": "Pizarro"
+},
+{
+"r": "Acuña"
+},
+{
+"r": "Salas"
+},
+{
+"r": "Navia"
+},
+{
+"r": "Fuentes"
+},
+{
+"r": "Muñoz"
+},
+{
+"r": "Álvarez"
+},
+{
+"r": "Francisco Rojas"
+},
+{
+"r": "Maldonado"
+},
+{
+"r": "Ricardo Rojas"
+},
+{
+"r": "Sierra"
+},
+{
+"r": "Rodrigo Núñez"
+},
+{
+"r": "Héctor Tapia"
+},
+{
+"r": "Norambuena"
+},
+{
+"r": "Marcelo Ramírez"
+},
+{
+"r": "Sergio Vargas"
+},
+{
+"r": "Chilavert"
+},
+{
+"r": "Gamarra"
+},
+{
+"r": "Ayala"
+},
+{
+"r": "Caniza"
+},
+{
+"r": "Arce"
+},
+{
+"r": "Paredes"
+},
+{
+"r": "Quintana"
+},
+{
+"r": "Roberto Acuña"
+},
+{
+"r": "Alvarenga"
+},
+{
+"r": "Cardozo"
+},
+{
+"r": "Santa Cruz"
+},
+{
+"r": "Sarabia"
+},
+{
+"r": "Miguel Cáceres"
+},
+{
+"r": "Da Silva"
+},
+{
+"r": "Enciso"
+},
+{
+"r": "Struway"
+},
+{
+"r": "Gavilán"
+},
+{
+"r": "Brizuela"
+},
+{
+"r": "Benítez"
+},
+{
+"r": "González"
+},
+{
+"r": "Campos"
+},
+{
+"r": "Tavarelli"
+},
+{
+"r": "Bobadilla"
+},
+{
+"r": "Carini"
+},
+{
+"r": "Montero"
+},
+{
+"r": "Lembo"
+},
+{
+"r": "Rodríguez"
+},
+{
+"r": "García"
+},
+{
+"r": "Guigou"
+},
+{
+"r": "Regueiro"
+},
+{
+"r": "Tais"
+},
+{
+"r": "Recoba"
+},
+{
+"r": "Darío Silva"
+},
+{
+"r": "Magallanes"
+},
+{
+"r": "Sorondo"
+},
+{
+"r": "Bizera"
+},
+{
+"r": "Méndez"
+},
+{
+"r": "Cedrés"
+},
+{
+"r": "Coelho"
+},
+{
+"r": "De los Santos"
+},
+{
+"r": "Nicolás Olivera"
+},
+{
+"r": "O'Neill"
+},
+{
+"r": "Richard Morales"
+},
+{
+"r": "Zalayeta"
+},
+{
+"r": "Munúa"
+},
+{
+"r": "Berbia"
+},
+{
+"r": "Bonano"
+},
+{
+"r": "Samuel"
+},
+{
+"r": "Ayala"
+},
+{
+"r": "Sensini"
+},
+{
+"r": "Simeone"
+},
+{
+"r": "Kily González"
+},
+{
+"r": "Zanetti"
+},
+{
+"r": "Verón"
+},
+{
+"r": "Crespo"
+},
+{
+"r": "Claudio López"
+},
+{
+"r": "Ortega"
+},
+{
+"r": "Pochettino"
+},
+{
+"r": "Placente"
+},
+{
+"r": "Vivas"
+},
+{
+"r": "Sorín"
+},
+{
+"r": "Almeyda"
+},
+{
+"r": "Husaín"
+},
+{
+"r": "Gallardo"
+},
+{
+"r": "Aimar"
+},
+{
+"r": "Cruz"
+},
+{
+"r": "Batistuta"
+},
+{
+"r": "Burgos"
+},
+{
+"r": "Cavallero"
+},
+{
+"r": "Cevallos"
+},
+{
+"r": "Espinoza"
+},
+{
+"r": "Poroso"
+},
+{
+"r": "Urrutia"
+},
+{
+"r": "De la Cruz"
+},
+{
+"r": "Obregón"
+},
+{
+"r": "Chalá"
+},
+{
+"r": "Méndez"
+},
+{
+"r": "Álex Aguinaga"
+},
+{
+"r": "Delgado"
+},
+{
+"r": "Kaviedes"
+},
+{
+"r": "Guagua"
+},
+{
+"r": "Guerrón"
+},
+{
+"r": "Ayoví"
+},
+{
+"r": "Burbano"
+},
+{
+"r": "Tenorio"
+},
+{
+"r": "Juan Aguinaga"
+},
+{
+"r": "Wellington Sánchez"
+},
+{
+"r": "Ángel Fernández"
+},
+{
+"r": "Ordóñez"
+},
+{
+"r": "Graziani"
+},
+{
+"r": "Ibarra"
+},
+{
+"r": "Corpo"
+},
+{
+"r": "Sogahata"
+},
+{
+"r": "Koji Nakata"
+},
+{
+"r": "Miyamoto"
+},
+{
+"r": "Morioka"
+},
+{
+"r": "Hato"
+},
+{
+"r": "Inamoto"
+},
+{
+"r": "Toda"
+},
+{
+"r": "Ono"
+},
+{
+"r": "Morishima"
+},
+{
+"r": "Takahara"
+},
+{
+"r": "Yanagisawa"
+},
+{
+"r": "Hattori"
+},
+{
+"r": "Oiwa"
+},
+{
+"r": "Ito"
+},
+{
+"r": "Myojin"
+},
+{
+"r": "Oku"
+},
+{
+"r": "Hidetoshi Nakata"
+},
+{
+"r": "Nakamura"
+},
+{
+"r": "Nakayama"
+},
+{
+"r": "Suzuki"
+},
+{
+"r": "Nishizawa"
+},
+{
+"r": "Minami"
+},
+{
+"r": "Kawaguchi"
+},
+{
+"r": "Lee Woon-jae"
+},
+{
+"r": "Lee Min-sung"
+},
+{
+"r": "Hong Myung-bo"
+},
+{
+"r": "Kim Tae-young"
+},
+{
+"r": "Kim Nam-il"
+},
+{
+"r": "Park Ji-sung"
+},
+{
+"r": "Ko Jong-soo"
+},
+{
+"r": "Lee Young-pyo"
+},
+{
+"r": "Yoo Sang-chul"
+},
+{
+"r": "Hwang Sun-hong"
+},
+{
+"r": "Ahn Jung-hwan"
+},
+{
+"r": "Shim Jae-won"
+},
+{
+"r": "Song Chong-gug"
+},
+{
+"r": "Choi Sung-yong"
+},
+{
+"r": "Kim Sang-sik"
+},
+{
+"r": "Kang Chul"
+},
+{
+"r": "Yoon Jung-hwan"
+},
+{
+"r": "Choi Tae-uk"
+},
+{
+"r": "Choi Yong-soo"
+},
+{
+"r": "Seol Ki-hyeon"
+},
+{
+"r": "Lee Dong-gook"
+},
+{
+"r": "Kim Yong-dae"
+},
+{
+"r": "Kim Byung-ji"
+},
+{
+"r": "Jiang Jin"
+},
+{
+"r": "Li Weifeng"
+},
+{
+"r": "Fan Zhiyi"
+},
+{
+"r": "Wu Chengying"
+},
+{
+"r": "Sun Jihai"
+},
+{
+"r": "Li Tie"
+},
+{
+"r": "Ma Mingyu"
+},
+{
+"r": "Li Xiaopeng"
+},
+{
+"r": "Qi Hong"
+},
+{
+"r": "Hao Haidong"
+},
+{
+"r": "Yang Chen"
+},
+{
+"r": "Zhang Enhua"
+},
+{
+"r": "Xu Yunlong"
+},
+{
+"r": "Chen Gang"
+},
+{
+"r": "Xu Yang"
+},
+{
+"r": "Shen Si"
+},
+{
+"r": "Shao Jiayi"
+},
+{
+"r": "Li Ming"
+},
+{
+"r": "Qu Shengqing"
+},
+{
+"r": "Su Maozhen"
+},
+{
+"r": "Xie Hui"
+},
+{
+"r": "Ou Chuliang"
+},
+{
+"r": "An Qi"
+},
+{
+"r": "Mirzapour"
+},
+{
+"r": "Rezaei"
+},
+{
+"r": "Golmohammadi"
+},
+{
+"r": "Peyrovani"
+},
+{
+"r": "Bagheri"
+},
+{
+"r": "Minavand"
+},
+{
+"r": "Mahdavikia"
+},
+{
+"r": "Kavianpour"
+},
+{
+"r": "Nikbakht"
+},
+{
+"r": "Karimi"
+},
+{
+"r": "Daei"
+},
+{
+"r": "Rahbarifar"
+},
+{
+"r": "Mahdavi"
+},
+{
+"r": "Hasheminasab"
+},
+{
+"r": "Halali"
+},
+{
+"r": "Navazi"
+},
+{
+"r": "Emamifar"
+},
+{
+"r": "Dinmohammadi"
+},
+{
+"r": "Estili"
+},
+{
+"r": "Kazemian"
+},
+{
+"r": "Hashemian"
+},
+{
+"r": "Fanaei"
+},
+{
+"r": "Broumand"
+},
+{
+"r": "Al-Deayea"
+},
+{
+"r": "Zubromawi"
+},
+{
+"r": "Al-Khilaiwi"
+},
+{
+"r": "Sulimani"
+},
+{
+"r": "Al-Dokhi"
+},
+{
+"r": "Al-Ghamdi"
+},
+{
+"r": "Al-Shahrani"
+},
+{
+"r": "Temyat"
+},
+{
+"r": "Al-Shalhoub"
+},
+{
+"r": "Al-Jaber"
+},
+{
+"r": "Bin Shehan"
+},
+{
+"r": "Ahmed Al-Dosari"
+},
+{
+"r": "Omar"
+},
+{
+"r": "Al-Jahani"
+},
+{
+"r": "Al-Saqri"
+},
+{
+"r": "Al-Shamrani"
+},
+{
+"r": "Hawsawi"
+},
+{
+"r": "Al-Meshal"
+},
+{
+"r": "Abdullah Al-Dosari"
+},
+{
+"r": "Al-Otaibi"
+},
+{
+"r": "Obeid Al-Dosari"
+},
+{
+"r": "Babkr"
+},
+{
+"r": "Al-Antaif"
+},
+{
+"r": "Schwarzer"
+},
+{
+"r": "Murphy"
+},
+{
+"r": "Moore"
+},
+{
+"r": "Tony Vidmar"
+},
+{
+"r": "Muscat"
+},
+{
+"r": "Skoko"
+},
+{
+"r": "Okon"
+},
+{
+"r": "Lazaridis"
+},
+{
+"r": "Emerton"
+},
+{
+"r": "Kewell"
+},
+{
+"r": "Viduka"
+},
+{
+"r": "Foxe"
+},
+{
+"r": "Popovic"
+},
+{
+"r": "Horvat"
+},
+{
+"r": "Tiatto"
+},
+{
+"r": "Corica"
+},
+{
+"r": "Bresciano"
+},
+{
+"r": "Agostino"
+},
+{
+"r": "Aloisi"
+},
+{
+"r": "Zdrilic"
+},
+{
+"r": "Sterjovski"
+},
+{
+"r": "Kalac"
+},
+{
+"r": "Bosnich"
+},
+{
+"r": "Kahn"
+},
+{
+"r": "Hierro"
+},
+{
+"r": "Nesta"
+},
+{
+"r": "Maldini"
+},
+{
+"r": "Thuram"
+},
+{
+"r": "Vieira"
+},
+{
+"r": "Giggs"
+},
+{
+"r": "Beckham"
+},
+{
+"r": "Zidane"
+},
+{
+"r": "Shevchenko"
+},
+{
+"r": "Owen"
+},
+{
+"r": "Stam"
+},
+{
+"r": "Patrik Andersson"
+},
+{
+"r": "Lizarazu"
+},
+{
+"r": "Roy Keane"
+},
+{
+"r": "Nedved"
+},
+{
+"r": "Figo"
+},
+{
+"r": "Rui Costa"
+},
+{
+"r": "Totti"
+},
+{
+"r": "Raúl"
+},
+{
+"r": "Kluivert"
+},
+{
+"r": "Buffon"
+},
+{
+"r": "Barthez"
+},
+{
+"r": "Chilavert"
+},
+{
+"r": "Montero"
+},
+{
+"r": "Iván Córdoba"
+},
+{
+"r": "Roberto Carlos"
+},
+{
+"r": "Arce"
+},
+{
+"r": "Verón"
+},
+{
+"r": "Rivaldo"
+},
+{
+"r": "Mahdavikia"
+},
+{
+"r": "Recoba"
+},
+{
+"r": "Kewell"
+},
+{
+"r": "Batistuta"
+},
+{
+"r": "Hong Myung-bo"
+},
+{
+"r": "Samuel"
+},
+{
+"r": "Emerson"
+},
+{
+"r": "Fortune"
+},
+{
+"r": "Hidetoshi Nakata"
+},
+{
+"r": "Okocha"
+},
+{
+"r": "Salas"
+},
+{
+"r": "Mboma"
+},
+{
+"r": "Santa Cruz"
+},
+{
+"r": "Pizarro"
+},
+{
+"r": "Carini"
+},
+{
+"r": "Óscar Córdoba"
+},
+{
+"r": "Shilton"
+},
+{
+"r": "Butcher"
+},
+{
+"r": "Fenwick"
+},
+{
+"r": "Sansom"
+},
+{
+"r": "Stevens"
+},
+{
+"r": "Gascoigne"
+},
+{
+"r": "Waddle"
+},
+{
+"r": "Hoddle"
+},
+{
+"r": "Bryan Robson"
+},
+{
+"r": "Lineker"
+},
+{
+"r": "Keegan"
+},
+{
+"r": "Reid"
+},
+{
+"r": "Moore"
+},
+{
+"r": "Wilson"
+},
+{
+"r": "Bobby Charlton"
+},
+{
+"r": "Edwards"
+},
+{
+"r": "Finney"
+},
+{
+"r": "Matthews"
+},
+{
+"r": "Dean"
+},
+{
+"r": "Greaves"
+},
+{
+"r": "Hurst"
+},
+{
+"r": "Banks"
+},
+{
+"r": "Francis"
+},
+{
+"r": "Bats"
+},
+{
+"r": "Trésor"
+},
+{
+"r": "Bossis"
+},
+{
+"r": "Amoros"
+},
+{
+"r": "Battiston"
+},
+{
+"r": "Fernandez"
+},
+{
+"r": "Giresse"
+},
+{
+"r": "Tigana"
+},
+{
+"r": "Platini"
+},
+{
+"r": "Papin"
+},
+{
+"r": "Cantona"
+},
+{
+"r": "Tusseau"
+},
+{
+"r": "Janvion"
+},
+{
+"r": "Lopez"
+},
+{
+"r": "Genghini"
+},
+{
+"r": "Ferreri"
+},
+{
+"r": "Kopa"
+},
+{
+"r": "Six"
+},
+{
+"r": "Rocheteau"
+},
+{
+"r": "Stopyra"
+},
+{
+"r": "Fontaine"
+},
+{
+"r": "Bellone"
+},
+{
+"r": "Ettori"
+},
+{
+"r": "Van Breukelen"
+},
+{
+"r": "Ronald Koeman"
+},
+{
+"r": "Rijkaard"
+},
+{
+"r": "Van Tiggelen"
+},
+{
+"r": "Van Aerle"
+},
+{
+"r": "Wouters"
+},
+{
+"r": "Erwin Koeman"
+},
+{
+"r": "Vanenburg"
+},
+{
+"r": "Mühren"
+},
+{
+"r": "Van Basten"
+},
+{
+"r": "Gullit"
+},
+{
+"r": "Cruyff"
+},
+{
+"r": "Israël"
+},
+{
+"r": "Krol"
+},
+{
+"r": "Suurbier"
+},
+{
+"r": "Van Hanegem"
+},
+{
+"r": "Haan"
+},
+{
+"r": "Rep"
+},
+{
+"r": "Rensenbrink"
+},
+{
+"r": "Van de Kerkhof"
+},
+{
+"r": "Neeskens"
+},
+{
+"r": "Jongbloed"
+},
+{
+"r": "Jansen"
+},
+{
+"r": "Zoff"
+},
+{
+"r": "Gentile"
+},
+{
+"r": "Scirea"
+},
+{
+"r": "Collovati"
+},
+{
+"r": "Cabrini"
+},
+{
+"r": "Oriali"
+},
+{
+"r": "Tardelli"
+},
+{
+"r": "Antognoni"
+},
+{
+"r": "Conti"
+},
+{
+"r": "Bettega"
+},
+{
+"r": "Rossi"
+},
+{
+"r": "Baresi"
+},
+{
+"r": "Facchetti"
+},
+{
+"r": "Bergomi"
+},
+{
+"r": "Mazzola"
+},
+{
+"r": "Rivera"
+},
+{
+"r": "Boninsegna"
+},
+{
+"r": "Signori"
+},
+{
+"r": "Vialli"
+},
+{
+"r": "Mancini"
+},
+{
+"r": "Riva"
+},
+{
+"r": "Schillaci"
+},
+{
+"r": "Zenga"
+},
+{
+"r": "Maier"
+},
+{
+"r": "Breitner"
+},
+{
+"r": "Schnellinger"
+},
+{
+"r": "Vogts"
+},
+{
+"r": "Beckenbauer"
+},
+{
+"r": "Bonhof"
+},
+{
+"r": "Haller"
+},
+{
+"r": "Overath"
+},
+{
+"r": "Netzer"
+},
+{
+"r": "Seeler"
+},
+{
+"r": "Müller"
+},
+{
+"r": "Schulz"
+},
+{
+"r": "Buchwald"
+},
+{
+"r": "Förster"
+},
+{
+"r": "Brehme"
+},
+{
+"r": "Kaltz"
+},
+{
+"r": "Schuster"
+},
+{
+"r": "Grabowski"
+},
+{
+"r": "Rummenigge"
+},
+{
+"r": "Littbarski"
+},
+{
+"r": "Völler"
+},
+{
+"r": "Schumacher"
+},
+{
+"r": "Matthäus"
+},
+{
+"r": "Leão"
+},
+{
+"r": "Júlio César"
+},
+{
+"r": "Oscar"
+},
+{
+"r": "Júnior"
+},
+{
+"r": "Leandro"
+},
+{
+"r": "Toninho Cerezo"
+},
+{
+"r": "Falcão"
+},
+{
+"r": "Sócrates"
+},
+{
+"r": "Zico"
+},
+{
+"r": "Careca"
+},
+{
+"r": "Müller"
+},
+{
+"r": "Luís Pereira"
+},
+{
+"r": "Carlos Alberto"
+},
+{
+"r": "Nílton Santos"
+},
+{
+"r": "Djalma Santos"
+},
+{
+"r": "Didi"
+},
+{
+"r": "Gérson"
+},
+{
+"r": "Rivellino"
+},
+{
+"r": "Pelé"
+},
+{
+"r": "Jairzinho"
+},
+{
+"r": "Tostão"
+},
+{
+"r": "Garrincha"
+},
+{
+"r": "Gilmar"
+},
+{
+"r": "Pumpido"
+},
+{
+"r": "Ruggeri"
+},
+{
+"r": "Brown"
+},
+{
+"r": "Garré"
+},
+{
+"r": "Cuciuffo"
+},
+{
+"r": "Batista"
+},
+{
+"r": "Enrique"
+},
+{
+"r": "Giusti"
+},
+{
+"r": "Burruchaga"
+},
+{
+"r": "Maradona"
+},
+{
+"r": "Valdano"
+},
+{
+"r": "Passarella"
+},
+{
+"r": "Luis Galván"
+},
+{
+"r": "Tarantini"
+},
+{
+"r": "Olguín"
+},
+{
+"r": "Ardiles"
+},
+{
+"r": "Gallego"
+},
+{
+"r": "Bertoni"
+},
+{
+"r": "Ortiz"
+},
+{
+"r": "Díaz"
+},
+{
+"r": "Kempes"
+},
+{
+"r": "Fillol"
+},
+{
+"r": "Di Stéfano"
+}
+],
+[
+{
+"r": "Irwin"
+},
+{
+"r": "Barrett"
+},
+{
+"r": "McPhail"
+},
+{
+"r": "Harty"
+},
+{
+"r": "Aaron Hughes"
+},
+{
+"r": "McAllister"
+},
+{
+"r": "Matteo"
+},
+{
+"r": "Steven Caldwell"
+},
+{
+"r": "Edington"
+},
+{
+"r": "Macco"
+},
+{
+"r": "Brown"
+},
+{
+"r": "Wallwork"
+},
+{
+"r": "May"
+},
+{
+"r": "Butt"
+},
+{
+"r": "Chadwick"
+},
+{
+"r": "Adams"
+},
+{
+"r": "Dixon"
+},
+{
+"r": "Parlour"
+},
+{
+"r": "Jeffers"
+},
+{
+"r": "Le Saux"
+},
+{
+"r": "Terry"
+},
+{
+"r": "Morris"
+},
+{
+"r": "Redknapp"
+},
+{
+"r": "Bowyer"
+},
+{
+"r": "Woodgate"
+},
+{
+"r": "Duberry"
+},
+{
+"r": "Mills"
+},
+{
+"r": "Batty"
+},
+{
+"r": "Wilcox"
+},
+{
+"r": "Bridges"
+},
+{
+"r": "Smith"
+},
+{
+"r": "Robinson"
+},
+{
+"r": "Griffin"
+},
+{
+"r": "Barton"
+},
+{
+"r": "Dyer"
+},
+{
+"r": "Cort"
+},
+{
+"r": "Shearer"
+},
+{
+"r": "Lee"
+},
+{
+"r": "Harper"
+},
+{
+"r": "Alan Wright"
+},
+{
+"r": "Hendrie"
+},
+{
+"r": "Vassell"
+},
+{
+"r": "Barry"
+},
+{
+"r": "Bewers"
+},
+{
+"r": "Stone"
+},
+{
+"r": "Taylor"
+},
+{
+"r": "Merson"
+},
+{
+"r": "Dublin"
+},
+{
+"r": "Myhill"
+},
+{
+"r": "Hargreaves"
+},
+{
+"r": "Ceciu"
+},
+{
+"r": "Hélder"
+},
+{
+"r": "Nuno Espírito"
+},
+{
+"r": "Delfim"
+},
+{
+"r": "Hugo Leal"
+},
+{
+"r": "Agostinho"
+},
+{
+"r": "Basto"
+},
+{
+"r": "Minanda"
+},
+{
+"r": "Ferrer"
+},
+{
+"r": "Marcelino"
+},
+{
+"r": "Gerard"
+},
+{
+"r": "Gabri"
+},
+{
+"r": "Dani"
+},
+{
+"r": "Alfonso"
+},
+{
+"r": "Reina"
+},
+{
+"r": "Karanka"
+},
+{
+"r": "Míchel Salgado"
+},
+{
+"r": "Iván Campo"
+},
+{
+"r": "Pavón"
+},
+{
+"r": "Celades"
+},
+{
+"r": "Guti"
+},
+{
+"r": "Rivera"
+},
+{
+"r": "César Sánchez"
+},
+{
+"r": "Rufete"
+},
+{
+"r": "Marchena"
+},
+{
+"r": "Gerardo"
+},
+{
+"r": "Albelda"
+},
+{
+"r": "Vicente"
+},
+{
+"r": "Angulo"
+},
+{
+"r": "Juan Sánchez"
+},
+{
+"r": "Salva"
+},
+{
+"r": "Palop"
+},
+{
+"r": "Rangel"
+},
+{
+"r": "Molina"
+},
+{
+"r": "Donato"
+},
+{
+"r": "Romero"
+},
+{
+"r": "Fran"
+},
+{
+"r": "César Martín"
+},
+{
+"r": "Capdevila"
+},
+{
+"r": "Amavisca"
+},
+{
+"r": "Sergio González"
+},
+{
+"r": "Dani Mallo"
+},
+{
+"r": "Arteta"
+},
+{
+"r": "Cristóbal"
+},
+{
+"r": "Farinós"
+},
+{
+"r": "José Mari"
+},
+{
+"r": "Javi Moreno"
+},
+{
+"r": "De la Peña"
+},
+{
+"r": "Ximelez"
+},
+{
+"r": "Baróta"
+},
+{
+"r": "Blanc"
+},
+{
+"r": "Silvestre"
+},
+{
+"r": "Grimandi"
+},
+{
+"r": "Gallas"
+},
+{
+"r": "Vignal"
+},
+{
+"r": "Diomède"
+},
+{
+"r": "Arphexad"
+},
+{
+"r": "Dacourt"
+},
+{
+"r": "Distin"
+},
+{
+"r": "Ginola"
+},
+{
+"r": "Angloma"
+},
+{
+"r": "Porato"
+},
+{
+"r": "Pierre-Fanfan"
+},
+{
+"r": "Irles"
+},
+{
+"r": "Bonnal"
+},
+{
+"r": "Giuly"
+},
+{
+"r": "Rodriguez"
+},
+{
+"r": "Abidal"
+},
+{
+"r": "Eloi"
+},
+{
+"r": "Biancarelli"
+},
+{
+"r": "Gregorini"
+},
+{
+"r": "Camara"
+},
+{
+"r": "Belmadi"
+},
+{
+"r": "Leroy"
+},
+{
+"r": "Ba"
+},
+{
+"r": "Martini"
+},
+{
+"r": "Dos Santos"
+},
+{
+"r": "Jurietti"
+},
+{
+"r": "Rool"
+},
+{
+"r": "Hemdani"
+},
+{
+"r": "Dahou"
+},
+{
+"r": "Letizi"
+},
+{
+"r": "Domi"
+},
+{
+"r": "Mendy"
+},
+{
+"r": "Édouard Cissé"
+},
+{
+"r": "Déhu"
+},
+{
+"r": "Potillon"
+},
+{
+"r": "Llacer"
+},
+{
+"r": "Laurent Leroy"
+},
+{
+"r": "Diawara"
+},
+{
+"r": "Alonzo"
+},
+{
+"r": "Sommeil"
+},
+{
+"r": "Roche"
+},
+{
+"r": "Bonnissel"
+},
+{
+"r": "Jemmali"
+},
+{
+"r": "Dugarry"
+},
+{
+"r": "Batlles"
+},
+{
+"r": "Alicarte"
+},
+{
+"r": "Grenet"
+},
+{
+"r": "Pavon"
+},
+{
+"r": "Legwinski"
+},
+{
+"r": "Bugnet"
+},
+{
+"r": "Sanchez"
+},
+{
+"r": "Richert"
+},
+{
+"r": "Roux"
+},
+{
+"r": "Dalmat"
+},
+{
+"r": "Moreau"
+},
+{
+"r": "Frey"
+},
+{
+"r": "Lamouchi"
+},
+{
+"r": "Boghossian"
+},
+{
+"r": "Zebina"
+},
+{
+"r": "Madouni"
+},
+{
+"r": "Demel"
+},
+{
+"r": "Sagnol"
+},
+{
+"r": "Karembeu"
+},
+{
+"r": "Perez"
+},
+{
+"r": "Valeny"
+},
+{
+"r": "Espimas"
+},
+{
+"r": "Léonard"
+},
+{
+"r": "Van Buyten"
+},
+{
+"r": "Cavens"
+},
+{
+"r": "Collen"
+},
+{
+"r": "Mbo Mpenza"
+},
+{
+"r": "Van der Gouw"
+},
+{
+"r": "Bergkamp"
+},
+{
+"r": "De Goey"
+},
+{
+"r": "Bogarde"
+},
+{
+"r": "Karelse"
+},
+{
+"r": "Grim"
+},
+{
+"r": "Vierklau"
+},
+{
+"r": "Van der Vaart"
+},
+{
+"r": "De Cler"
+},
+{
+"r": "Van der Gun"
+},
+{
+"r": "Knopper"
+},
+{
+"r": "Van der Meyde"
+},
+{
+"r": "Hossé"
+},
+{
+"r": "Stekelenburg"
+},
+{
+"r": "Zoetebier"
+},
+{
+"r": "De Haan"
+},
+{
+"r": "Van Wonderen"
+},
+{
+"r": "Van Haaren"
+},
+{
+"r": "Paauwe"
+},
+{
+"r": "Bosvelt"
+},
+{
+"r": "Van Gobbel"
+},
+{
+"r": "De Visser"
+},
+{
+"r": "Graafland"
+},
+{
+"r": "Carlo l'Ami"
+},
+{
+"r": "Waterreus"
+},
+{
+"r": "Faber"
+},
+{
+"r": "Lucius"
+},
+{
+"r": "Bouma"
+},
+{
+"r": "Bruggink"
+},
+{
+"r": "Dirkx"
+},
+{
+"r": "Wielaert"
+},
+{
+"r": "Ooijer"
+},
+{
+"r": "Colin"
+},
+{
+"r": "De Jong"
+},
+{
+"r": "Hesselink"
+},
+{
+"r": "Lodewijks"
+},
+{
+"r": "Huylens"
+},
+{
+"r": "Henchoz"
+},
+{
+"r": "Zola"
+},
+{
+"r": "Di Matteo"
+},
+{
+"r": "Dalla Bona"
+},
+{
+"r": "Carboni"
+},
+{
+"r": "Roma"
+},
+{
+"r": "Gentile"
+},
+{
+"r": "Cristiano Zanetti"
+},
+{
+"r": "Ventola"
+},
+{
+"r": "Fontana"
+},
+{
+"r": "Pessotto"
+},
+{
+"r": "Cristian Zenoni"
+},
+{
+"r": "Paramatti"
+},
+{
+"r": "Ferrara"
+},
+{
+"r": "Birindelli"
+},
+{
+"r": "Maresca"
+},
+{
+"r": "Conte"
+},
+{
+"r": "Rampulla"
+},
+{
+"r": "Costacurta"
+},
+{
+"r": "Ambrosini"
+},
+{
+"r": "Donati"
+},
+{
+"r": "Pirlo"
+},
+{
+"r": "Sebastiano Rossi"
+},
+{
+"r": "Fiori"
+},
+{
+"r": "Peruzzi"
+},
+{
+"r": "Negro"
+},
+{
+"r": "Colonnese"
+},
+{
+"r": "Favalli"
+},
+{
+"r": "Giannichedda"
+},
+{
+"r": "Dino Baggio"
+},
+{
+"r": "Simone Inzaghi"
+},
+{
+"r": "Marchegiani"
+},
+{
+"r": "Favazza"
+},
+{
+"r": "Sartor"
+},
+{
+"r": "Di Vaio"
+},
+{
+"r": "Torrisi"
+},
+{
+"r": "Mangone"
+},
+{
+"r": "Ferrari"
+},
+{
+"r": "Benarrivo"
+},
+{
+"r": "Bonazzoli"
+},
+{
+"r": "Alfonso"
+},
+{
+"r": "Taglialatela"
+},
+{
+"r": "Pierini"
+},
+{
+"r": "Adani"
+},
+{
+"r": "Moretti"
+},
+{
+"r": "Tarozzi"
+},
+{
+"r": "Baronio"
+},
+{
+"r": "Di Livio"
+},
+{
+"r": "Chiesa"
+},
+{
+"r": "Marco Rossi"
+},
+{
+"r": "Morfeo"
+},
+{
+"r": "Firicano"
+},
+{
+"r": "Torricelli"
+},
+{
+"r": "Vanoli"
+},
+{
+"r": "Amoroso"
+},
+{
+"r": "Cois"
+},
+{
+"r": "Rossitto"
+},
+{
+"r": "Mario Cassano"
+},
+{
+"r": "Pelizzoli"
+},
+{
+"r": "Panucci"
+},
+{
+"r": "Fuser"
+},
+{
+"r": "Cassano"
+},
+{
+"r": "Antonioli"
+},
+{
+"r": "Reina"
+},
+{
+"r": "Cellini"
+},
+{
+"r": "Horváth"
+},
+{
+"r": "Babbel"
+},
+{
+"r": "Bierhoff"
+},
+{
+"r": "Kohler"
+},
+{
+"r": "Heinrich"
+},
+{
+"r": "Metzelder"
+},
+{
+"r": "Bugri"
+},
+{
+"r": "Herrlich"
+},
+{
+"r": "Bobic"
+},
+{
+"r": "Laux"
+},
+{
+"r": "Ratajczak"
+},
+{
+"r": "Jeremies"
+},
+{
+"r": "Effenberg"
+},
+{
+"r": "Fink"
+},
+{
+"r": "Tarnat"
+},
+{
+"r": "Dreher"
+},
+{
+"r": "Wessels"
+},
+{
+"r": "Sebescen"
+},
+{
+"r": "Kirsten"
+},
+{
+"r": "Zepek"
+},
+{
+"r": "Daun"
+},
+{
+"r": "Brdaric"
+},
+{
+"r": "Rink"
+},
+{
+"r": "Starke"
+},
+{
+"r": "Vorlander"
+},
+{
+"r": "Ostbaut"
+},
+{
+"r": "Schmeichel"
+},
+{
+"r": "Bøgelund"
+},
+{
+"r": "Nahadekar"
+},
+{
+"r": "Heggem"
+},
+{
+"r": "Njorgo"
+},
+{
+"r": "Farnerud"
+},
+{
+"r": "Elmander"
+},
+{
+"r": "Smolarek"
+},
+{
+"r": "Zetterberg"
+},
+{
+"r": "Stremer"
+},
+{
+"r": "Pasanen"
+},
+{
+"r": "Zamenhof"
+},
+{
+"r": "Kersen"
+},
+{
+"r": "Prso"
+},
+{
+"r": "Runje"
+},
+{
+"r": "Babic"
+},
+{
+"r": "Frank Juric"
+},
+{
+"r": "Stevic"
+},
+{
+"r": "Gavrancic"
+},
+{
+"r": "Dulic"
+},
+{
+"r": "Raducioiu"
+},
+{
+"r": "Ghioane"
+},
+{
+"r": "Cernat"
+},
+{
+"r": "Iouga"
+},
+{
+"r": "Anatolakis"
+},
+{
+"r": "Giannakopoulos"
+},
+{
+"r": "Amanatidis"
+},
+{
+"r": "Antzas"
+},
+{
+"r": "Kontis"
+},
+{
+"r": "Kostoulas"
+},
+{
+"r": "Giannou"
+},
+{
+"r": "Georgiou"
+},
+{
+"r": "Emre Asik"
+},
+{
+"r": "Suat"
+},
+{
+"r": "Ümit Karan"
+},
+{
+"r": "Vedat"
+},
+{
+"r": "Emrah"
+},
+{
+"r": "Bülent Akin"
+},
+{
+"r": "Serkan"
+},
+{
+"r": "Göktan"
+},
+{
+"r": "Inan"
+},
+{
+"r": "Bölükbasi"
+},
+{
+"r": "Reva"
+},
+{
+"r": "Dmytrulin"
+},
+{
+"r": "Kosovskyi"
+},
+{
+"r": "Venhlynskyi"
+},
+{
+"r": "Korneev"
+},
+{
+"r": "Ivarov"
+},
+{
+"r": "Kachloul"
+},
+{
+"r": "Mido"
+},
+{
+"r": "Idahor"
+},
+{
+"r": "Hejduk"
+},
+{
+"r": "Victoria"
+},
+{
+"r": "Edu"
+},
+{
+"r": "Rochemback"
+},
+{
+"r": "Geovanni"
+},
+{
+"r": "Flávio Conceição"
+},
+{
+"r": "Sávio"
+},
+{
+"r": "Emerson"
+},
+{
+"r": "Djalminha"
+},
+{
+"r": "Adriano"
+},
+{
+"r": "Fernandão"
+},
+{
+"r": "Ronaldinho"
+},
+{
+"r": "Aloísio"
+},
+{
+"r": "Alex Dias"
+},
+{
+"r": "Eduardo Costa"
+},
+{
+"r": "Christian"
+},
+{
+"r": "Paulo Miranda"
+},
+{
+"r": "Wamberto"
+},
+{
+"r": "Maxwell"
+},
+{
+"r": "Leonardo"
+},
+{
+"r": "Leonardo"
+},
+{
+"r": "Athirson"
+},
+{
+"r": "Serginho"
+},
+{
+"r": "Taffarel"
+},
+{
+"r": "Amaral"
+},
+{
+"r": "Leandro"
+},
+{
+"r": "Aldair"
+},
+{
+"r": "Marcos Assunção"
+},
+{
+"r": "Francisco Lima"
+},
+{
+"r": "Dedê"
+},
+{
+"r": "Amoroso"
+},
+{
+"r": "Paulo Sérgio"
+},
+{
+"r": "Zé Roberto"
+},
+{
+"r": "Giovanni"
+},
+{
+"r": "Zé Elias"
+},
+{
+"r": "Capone"
+},
+{
+"r": "João Batista"
+},
+{
+"r": "Castolo"
+},
+{
+"r": "Amarilla"
+},
+{
+"r": "Pandiani"
+},
+{
+"r": "Alvez"
+},
+{
+"r": "Fleurquin"
+},
+{
+"r": "Bassedas"
+},
+{
+"r": "Cordone"
+},
+{
+"r": "Saviola"
+},
+{
+"r": "Solari"
+},
+{
+"r": "Pellegrino"
+},
+{
+"r": "Scaloni"
+},
+{
+"r": "Bernardi"
+},
+{
+"r": "Tuzzio"
+},
+{
+"r": "Heinze"
+},
+{
+"r": "Guly"
+},
+{
+"r": "Chamot"
+},
+{
+"r": "Redondo"
+},
+{
+"r": "Castromán"
+},
+{
+"r": "González"
+},
+{
+"r": "Balbo"
+},
+{
+"r": "Sebastián Cejas"
+},
+{
+"r": "Schiavi"
+},
+{
+"r": "Burdisso"
+},
+{
+"r": "Martínez"
+},
+{
+"r": "Traverso"
+},
+{
+"r": "Villarreal"
+},
+{
+"r": "Riquelme"
+},
+{
+"r": "Schelotto"
+},
+{
+"r": "Delgado"
+},
+{
+"r": "Medina"
+},
+{
+"r": "Rodríguez"
+},
+{
+"r": "Pinto"
+},
+{
+"r": "Battaglia"
+},
+{
+"r": "Marchant"
+},
+{
+"r": "Barijho"
+},
+{
+"r": "Carreño"
+},
+{
+"r": "Giménez"
+},
+{
+"r": "Gaitán"
+},
+{
+"r": "Abbondanzieri"
+},
+{
+"r": "Hidetoshi Nakata"
+},
+{
+"r": "Inamoto"
+},
+{
+"r": "Ono"
+},
+{
+"r": "Takahara"
+},
+{
+"r": "Burns"
+},
+{
+"r": "Burchet"
+},
+{
+"r": "Gudjohnsen"
+},
+{
+"r": "Shatskikh"
+},
+{
+"r": "Aleksidze"
+},
+{
+"r": "Kaladze"
+},
+{
+"r": "Khatskevich"
+},
+{
+"r": "Belkevich"
+},
+{
+"r": "Kapetanovic"
+},
+{
+"r": "Salihamidzic"
+},
+{
+"r": "Gillet"
+},
+{
+"r": "Moussa Saïb"
+},
+{
+"r": "Yakubu"
+},
+{
+"r": "Gyan"
+},
+{
+"r": "Eric Addo"
+},
+{
+"r": "Appiah"
+},
+{
+"r": "Otto Addo"
+},
+{
+"r": "Kuffour"
+},
+{
+"r": "Ofori-Quaye"
+},
+{
+"r": "Domoraud"
+},
+{
+"r": "Bakayoko"
+},
+{
+"r": "Diabaté"
+},
+{
+"r": "Kalou"
+},
+{
+"r": "Lassissi"
+},
+{
+"r": "LuaLua"
+},
+{
+"r": "Afanou"
+},
+{
+"r": "Nonda"
+},
+{
+"r": "Kallon"
+},
+{
+"r": "Yorke"
+},
+{
+"r": "Samuel"
+}
+]
+]

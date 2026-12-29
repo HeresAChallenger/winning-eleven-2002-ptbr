@@ -1,0 +1,14 @@
+# Nunca versionar o jogo nem arquivos derivados dele
+*.bin
+*.BIN
+*.cue
+*.chd
+*.iso
+*.img
+*.mcr
+*.mcd
+*.zip
+*.7z
+*.56
+receita.b64
+__pycache__/

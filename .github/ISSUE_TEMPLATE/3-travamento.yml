@@ -1,0 +1,57 @@
+name: Travamento ou problema técnico
+description: O jogo não abre, trava, mostra a tela corrompida ou o aplicador dá erro
+title: "[Técnico] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Por favor, não envie o jogo nem links para ele.
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu
+      description: Conte o que você fez antes do problema e, se puder, arraste para cá uma foto ou captura.
+    validations:
+      required: true
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde você joga
+      options: [PS1, MiSTer FPGA, DuckStation, RetroArch, Outro, O erro foi no aplicador]
+    validations:
+      required: true
+  - type: input
+    id: detalhes
+    attributes:
+      label: Versão do emulador, do core ou do navegador
+  - type: dropdown
+    id: repete
+    attributes:
+      label: Acontece de novo ao repetir?
+      options: ["Sim", "Não", "Não testei"]
+    validations:
+      required: true
+  - type: dropdown
+    id: original
+    attributes:
+      label: O mesmo problema acontece no jogo sem tradução?
+      options: ["Não", "Sim", "Não testei"]
+    validations:
+      required: true
+  - type: dropdown
+    id: save
+    attributes:
+      label: Você usava algum save?
+      options: ["Não", "Save de campeonato no memory card", "Option File", "Save state do emulador"]
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      value: beta 5
+    validations:
+      required: true
+  - type: input
+    id: sha
+    attributes:
+      label: SHA-1 da imagem em português
+      description: Opcional. Ajuda a saber se a tradução foi aplicada no jogo certo.
