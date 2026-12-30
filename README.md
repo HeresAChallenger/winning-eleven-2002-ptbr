@@ -2,7 +2,11 @@
 
 Tradução de fãs de **World Soccer Winning Eleven 2002** (Konami, PlayStation, 2002), feita a partir da versão japonesa. Os menus estão em português, com acentos e cedilha, e os jogadores e clubes aparecem com os nomes reais.
 
-> **Status: beta 6.4.** A beta 5 rodou no MiSTer e no PS1. A 6.4 só foi testada em emulador, e nem todas as telas foram vistas em português. Se você jogar, [relate o que encontrar](../../issues/new/choose).
+> **Versão 1.0.** O jogo já começa com tudo liberado. A beta 5 rodou no MiSTer e no PS1; a 1.0 só foi testada em emulador. Se você jogar, [relate o que encontrar](../../issues/new/choose).
+
+## Tudo liberado desde o início
+
+O Option File criado pelo jogo já traz as seleções clássicas, os 32 clubes da Liga Mestre no amistoso e o estádio Clubhouse. Um Option File que você já tinha continua como estava: para ver tudo liberado, use um memory card (ou canal) sem Option File do jogo.
 
 ## O que foi traduzido
 
@@ -27,7 +31,7 @@ Uma imagem do jogo **japonês original** (SLPM-87056), feita a partir do seu pr�
 | | Tamanho | SHA-1 |
 |---|---|---|
 | Faixa 1 do jogo original | 306.834.864 bytes | `2fe78a4ad41158742df6ee0644788963b0e49750` |
-| Imagem completa em português (beta 6.4) | 474.784.128 bytes | `6f62a5d4e41ba792515013d8de12266e4a209ad2` |
+| Imagem completa em português (1.0) | 474.784.128 bytes | `78c0a9549ef5bff49627a792c4ec986dd65576a8` |
 
 Uma imagem já modificada por outra tradução não serve.
 
@@ -35,7 +39,9 @@ Uma imagem já modificada por outra tradução não serve.
 
 1. Baixe o pacote na página de [releases](../../releases), descompacte e abra `winning-eleven-2002-ptbr-aplicador.html` no navegador, em um computador.
 2. Escolha o `.chd` ou o `.bin` do jogo. Tudo acontece no seu computador e nada é enviado.
-3. Baixe o `.bin` e o `.cue` novos para a mesma pasta e abra o `.cue`.
+3. Baixe o `.bin`, o `.cue` e o `.cu2` novos para a mesma pasta. No emulador ou no MiSTer, abra o `.cue`.
+
+**PSIO:** copie o `.bin` e o `.cu2`, com o mesmo nome, para a pasta do jogo. O PSIO não lê o `.cue`, e sem o `.cu2` a música do menu não toca.
 
 Se o seu jogo tem um `.bin` por faixa, escolha o da faixa 1 e troque só esse arquivo em uma cópia da pasta.
 
@@ -52,7 +58,8 @@ Se o seu jogo tem um `.bin` por faixa, escolha o da faixa 1 e troque só esse ar
 
 | Parte | Situação |
 |---|---|
-| MiSTer FPGA e PS1 | A beta 5 roda; a 6.4 ainda não foi testada neles |
+| MiSTer FPGA e PS1 | A beta 5 roda; a 1.0 ainda não foi testada neles |
+| Música do menu no PSIO com o `.cu2` | Ainda não testada |
 | Partida completa, formação, substituição, intervalo e resultado | Vistos em emulador |
 | Os 15 estádios, memory card e modo de edição | Vistos em emulador |
 | Liga Mestre: partida, reforços, tabelas, artilharia e assistências | Vista em emulador |
@@ -61,7 +68,7 @@ Se o seu jogo tem um `.bin` por faixa, escolha o da faixa 1 e troque só esse ar
 | Fim de temporada da Liga Mestre | Ainda não visto |
 | Carregar um save do modo Liga | Ainda não testado |
 
-As quatro últimas linhas são onde o seu teste mais ajuda.
+As linhas marcadas como ainda não vistas ou não testadas são onde o seu teste mais ajuda.
 
 **Defeito conhecido:** em listas com 16 seleções de nome comprido, o último nome pode perder as letras finais. O jogo tem um limite de letras por tela. Em Reforços, nomes muito compridos encostam no número do custo.
 

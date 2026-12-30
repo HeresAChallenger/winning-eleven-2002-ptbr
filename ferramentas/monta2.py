@@ -142,11 +142,17 @@ def imm(d,n,l):
         i=a-b+o;assert struct.unpack_from('<H',d,i)[0]==v,(hex(a),d[i:i+4].hex(),v);struct.pack_into('<H',d,i,w)
 def l1(t):return t.encode('latin1')
 def sup(t):return bytes(fontes_pt.SUP.get(c,ord(c)) for c in t)
+def tudo_liberado(d):
+    """INIT.BIN monta o arquivo de opções padrão: já nasce com tudo liberado (bits 0-10 em +0x14, e +0xc para o jogo não anunciar de novo)"""
+    antes=[0x24020002,0xa1200010,0xa1630007,0xa16004fe,0xa5220012,0x24020010,0xa1600501,0xa163000e,0xa1220002,0x24020002,0xa1620012,0x91230000]
+    depois=[0x240207ff,0xa5620014,0xa562000c,0xa1200010,0xa1630007,0xa16004fe,0xa5280012,0x24020010,0xa1600501,0xa163000e,0xa1220002,0xa1680012]
+    assert list(struct.unpack_from('<12I',d,0x6d0))==antes,[hex(x) for x in struct.unpack_from('<12I',d,0x6d0)];struct.pack_into('<12I',d,0x6d0,*depois)
 def tudo():
     ler=lambda n:bytearray(open(R+'fs/'+n,'rb').read());N={};AR={}
     def P(n):return N.setdefault(n,ler(n))
     def arq(n):return AR.setdefault(n,Arq(n))
     g,T,pos=folha960()
+    tudo_liberado(P('INIT.BIN'))
     # EXE
     e=P('SLPM_870.56');M.codigo_exe(e)
     at=lambda n:(lambda v:v-BASE[n][0]+BASE[n][1])

@@ -35,3 +35,11 @@ O `pt.bin` da montagem não tem os códigos de correção dos setores alterados.
 ## O que o aplicador traz
 
 A receita guarda os textos e desenhos novos, além de instruções para copiar trechos da imagem que você escolher. Ela confere o SHA-1 de cada arquivo do jogo antes e depois da troca. Sem a imagem original, não há como montar o jogo a partir dela.
+
+## Tudo liberado por padrão
+
+Os itens liberáveis são bits de `0x80072b34` (bits 0 a 10), salvos no Option File; `0x80072b2c` guarda quais já foram anunciados. `INIT.BIN` (carregado em `0x80110000`) monta os valores padrão, e a tradução passa a gravar `0x7ff` nos dois.
+
+## PSIO
+
+O PSIO ignora o `.cue` e lê um `.cu2` para as faixas de áudio. O aplicador gera esse arquivo no formato 2 do Systems Console, com tudo deslocado em 2 segundos.
